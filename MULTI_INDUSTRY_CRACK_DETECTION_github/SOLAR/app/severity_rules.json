@@ -1,0 +1,36 @@
+{
+  "_help": "SOLAR severity rules. 'level' = normal level of a defect type, 'large_level' = level when that type covers at least 'large_area_pct' % of the picture. large_area_pct values are chosen on the Validation split by app/calibrate_severity.py (never on Test). Calibrated solar1 @ conf 0.15: see results/solar1_eval/severity_calibration.md.",
+  "version": "solar-1.0 (calibrated on Validation, solar1 @ 0.15)",
+  "classes": {
+    "Physical Damage": {
+      "level": "High",
+      "large_level": "Critical",
+      "large_area_pct": 48.8,
+      "action": "broken glass / cells or burn marks - switch off and make safe, then a qualified PV technician should inspect; damaged modules are usually replaced"
+    },
+    "Defective": {
+      "level": "Medium",
+      "large_level": "High",
+      "large_area_pct": 98.1,
+      "action": "panel looks faulty - inspect closely (visual check, thermal camera, I-V curve) to find out what is wrong"
+    },
+    "Dusty": {
+      "level": "Low",
+      "large_level": "Medium",
+      "large_area_pct": 74.3,
+      "action": "dust / dirt - plan cleaning (water or soft brush, following the maker's instructions)"
+    },
+    "Bird Drop": {
+      "level": "Low",
+      "large_level": "Medium",
+      "large_area_pct": 37.7,
+      "action": "bird droppings - clean soon (droppings shade cells and can cause local heating)"
+    },
+    "Snow": {
+      "level": "Low",
+      "large_level": "Medium",
+      "large_area_pct": 49.0,
+      "action": "snow - usually wait for it to slide off / melt; remove only with safe tools and without scratching the glass"
+    }
+  }
+}

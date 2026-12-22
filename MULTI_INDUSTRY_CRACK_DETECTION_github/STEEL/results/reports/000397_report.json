@@ -1,0 +1,125 @@
+{
+  "path": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\STEEL\\DATASET\\Test\\images\\000397.png",
+  "yolo": {
+    "image": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\STEEL\\DATASET\\Test\\images\\000397.png",
+    "width": 512,
+    "height": 512,
+    "confidence_threshold": 0.25,
+    "crack_count": 1,
+    "crack_pixels": 7106,
+    "crack_area_percent": 2.711,
+    "cracks": [
+      {
+        "confidence": 0.482,
+        "bbox_xyxy": [
+          215,
+          0,
+          304,
+          235
+        ],
+        "location": "top-centre",
+        "orientation": "vertical",
+        "area_px": 7106,
+        "approx_length_px": 235.7,
+        "approx_mean_width_px": 30.2
+      }
+    ]
+  },
+  "depth_run": {
+    "device": "cuda (fp16)",
+    "estimated_focal_length_px": 1591.0,
+    "gpu_peak_gb": 3.69
+  },
+  "depth_stats": {
+    "crack_pixels": 7106,
+    "surrounding_pixels": 13055,
+    "crack_region": {
+      "min_m": 1.0298,
+      "mean_m": 1.0632,
+      "median_m": 1.0593,
+      "max_m": 1.1554,
+      "std_m": 0.01996
+    },
+    "surrounding_surface": {
+      "min_m": 1.0212,
+      "mean_m": 1.0821,
+      "median_m": 1.0729,
+      "max_m": 1.3204,
+      "std_m": 0.04759
+    },
+    "whole_image": {
+      "min_m": 1.016,
+      "mean_m": 1.3494,
+      "median_m": 1.1981,
+      "max_m": 2.3641,
+      "std_m": 0.32528
+    },
+    "median_difference_crack_minus_surface_mm": -13.57,
+    "robust_z_score": -0.257,
+    "interpretation": "No meaningful distance difference between crack and surrounding surface"
+  },
+  "rag_question": "How should a surface crack in steel be inspected and repaired? (1 vertical surface crack(s) found on the photo)",
+  "rag_hits": [
+    {
+      "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+      "page": 45,
+      "text": "completes the full-thickness repair. 6. Grind both sides of the new weld smooth to be flush with the existing material. 7. If necessary, prime and paint the bare surfaces. Document the location and repair procedure for inclusion in the bridge file for use during future inspections.",
+      "score": 0.8723,
+      "title": "Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges (FHWA-IF-13-020)",
+      "publisher": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif13020/hif13020.pdf"
+    },
+    {
+      "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+      "page": 121,
+      "text": "depth of the crack is greater than what can be repaired using surface treatments, splice plates will have to be designed and installed. First assume the flange is completely severed and calculate the required area of the splice plates needed to restore the lost area. Assume the splice plate will be made from the same strength material as the girder. 225.11)94.0()975.11( inininAf =⋅= Since bolts will be used to attach the doubler plates, and extra area of plate needs to be added on to account for the net section loss due to the bolt holes in the girder flange. Assume two rows of 22mm (7/8 inch) bolts will be used so: 22 13)94.0)(9375.0)(2()25.11( ininininAplates =+= Use two 4.0 x 0.75 in. (101.6 x 19.1 mm) plates above the flange and one 10.0 x 1.0 in. (254.0 x 25.4 mm) plate below the flange which gives a cross-sectional area of the plate to be 13.0 in.2 (8387 mm2). Determine the number of A490 bolts for a slip critical connection to develop the strength of the doubler plates. boltsplanesslipksi ksiinbolts 3.22) 2)(21)(875.0(25. )50)(25.11(# 2 2 == π To maintain a symmetric bolt pattern, two rows of 12 bolts will be required on each side of the crack. This splice plate detail will be able to transmit the flange force even if the",
+      "score": 0.87,
+      "title": "Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges (FHWA-IF-13-020)",
+      "publisher": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif13020/hif13020.pdf"
+    },
+    {
+      "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+      "page": 44,
+      "text": "of enbrittlement cracking.(2) Procedure 1. Identify crack tips with dye penetrant or magnetic particle testing as shown in Figure 8 and Figure 10 respectively. 2. Grind or air arc gouge the length of the crack, through three-quarter the thickness of the cracked material. Make sure the channel has a distinct V- or U-shape before proceeding to the next step.",
+      "score": 0.8691,
+      "title": "Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges (FHWA-IF-13-020)",
+      "publisher": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif13020/hif13020.pdf"
+    },
+    {
+      "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+      "page": 13,
+      "text": "Figure 1 shows the surface of a common fatigue crack. This crack originated at the toe of a repair butt weld in the flange of a welded built-up I-girder (hence the access hole cut into the web). The appearance of a fatigue crack is typically smooth and silky, as shown in Figure 1. Fatigue surfaces usually show distinct striations outlining the shape of the crack as it grew (as seen in Figure 1) and these point back to the origination point of the crack Photo. Typical fatigue crack across a repaired flange butt weld in a welded I-girder test Figure 1. specimen. The arrows show the direction crack growth and the fatigue striations show how the crack grew elliptically through the flange. Photo courtesy of US Coast Guard.(8)",
+      "score": 0.8686,
+      "title": "Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges (FHWA-IF-13-020)",
+      "publisher": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif13020/hif13020.pdf"
+    },
+    {
+      "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+      "page": 28,
+      "text": "field becomes disrupted at a crack and the lines of flux must flow around the crack. This creates a concentration of the magnetic field around the crack. A fine iron filling powder is sprinkled in the area of interest while the yoke is magnetized, and the powder is only attracted to areas with a magnetic concentration, like the crack shown in Figure 10. The technique is good at finding exposed cracks, and in some circumstances cracks that have not yet propagated to the surface. Magnetic particle testing can work through paint, but not reliably and is not recommended. Paint should be removed to provide optimum results. Other nondestructive techniques can be used, but the availability becomes more limited and cost will increase over dye penetrant and magnetic particle testing. Typically this is because other techniques will require the use of expensive transducers and electronics and highly trained operators. Other techniques that have been successively implemented are eddy current, ultrasonic testing (either manual or automatic), and time-to-flight-diffraction. Photo. These two pictures show how cracks can sometimes be found from Figure 7. discoloration or rust staining. Photo courtesy of the Iowa Department of Transportation.",
+      "score": 0.8681,
+      "title": "Manual for Repair and Retrofit of Fatigue Cracks in Steel Bridges (FHWA-IF-13-020)",
+      "publisher": "US Federal Highway Administration",
+      "url": "https://www.fhwa.dot.gov/bridge/steel/pubs/hif13020/hif13020.pdf"
+    },
+    {
+      "source": "HSE_Best_Practice_NDT.pdf",
+      "page": 11,
+      "text": "procedure should define a level of surface finish which is commensurate with the minimum size of defect that is required to be detected. /g183/g32 The operator should be satisfied that, as a minimum, the surface finish of the component meets the requirements of the appropriate inspection procedure and is satisfactory for inspection. /g183/g32 Mechanical cleaning should be applied with care prior to dye penetrant inspection to avoid closing any defects. The use of acid etching should be considered if it is judged necessary to re-open any defects. 4.5 Cleaning Cleaning is crucial to the success of both dye penetrant and magnetic particle inspections. For both methods, the inspection procedure should specify the cleaning requirements for the particular inspection and the operator should check that what has been achieved is satisfactory. A note should be made in the inspection report of any problems.",
+      "score": 0.8634,
+      "title": "Best Practice for the Procurement and Conduct of Non-Destructive Testing",
+      "publisher": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/comah/assets/docs/ndt2.pdf"
+    }
+  ],
+  "vlm_prompt": "You are an assistant helping with visual screening of a steel surface for cracks.\n\nImage 1 is the original photo. Image 2 is the same photo with the cracks found by the YOLO\nsegmentation model coloured red.\n\nYOLO MEASUREMENTS (trusted numbers, do not change them; sizes are in pixels, not millimetres):\n{\n  \"image_size_px\": \"512x512\",\n  \"number_of_detected_cracks\": 1,\n  \"total_crack_area_px\": 7106,\n  \"crack_area_percent_of_image\": 2.711,\n  \"per_crack\": [\n    {\n      \"id\": 1,\n      \"location\": \"top-centre\",\n      \"orientation\": \"vertical\",\n      \"approx_length_px\": 235.7,\n      \"approx_mean_width_px\": 30.2,\n      \"area_px\": 7106,\n      \"confidence\": 0.482\n    }\n  ]\n}\n\nRULES:\n- Base your answer on what you can see in the images and on the YOLO numbers above.\n- Do not invent measurements in millimetres; real size is unknown without a scale.\n- Physical crack depth cannot be seen or measured from a photo. Do not mention or guess depth.\n- If something is unclear, say so.\n\nWrite a short inspection description with these headings:\n1. Location - where the cracks are in the image.\n2. Shape - straight, curved, branched, continuous or broken.\n3. Size - length and width in pixels, using the YOLO numbers.\n4. Orientation - horizontal, vertical or diagonal.\n5. Severity - give an indicative visual severity (Low / Medium / High) and the reason, based only on\n   number, length, width and pattern of the cracks. This is an AI screening opinion only, not an\n   engineering decision.\n6. Note - one sentence saying a qualified inspector should confirm with a suitable test.\n",
+  "vlm_text": "1. Location: The crack is located in the upper-left portion of the image, positioned vertically along the edge of a light-grey, textured surface. It runs adjacent to a darker, vertical line.\n2. Shape: The crack is a single, continuous vertical line with a slightly irregular profile, appearing as a narrow groove.\n3. Size: The crack has a length of approximately 235.7 pixels and a mean width of 30.2 pixels. Its total area is 7106 pixels².\n4. Orientation: The crack is oriented vertically.\n5. Severity: The crack is classified as Medium severity. It is a continuous, vertical crack with a relatively high length and width, though it is narrow. The confidence score of 0.482 indicates some uncertainty in detection, but the observed features are significant enough to warrant attention.\n6. Note: A qualified inspector should confirm the presence of this crack using a non-destructive testing method such as a penetrant inspection or a visual ultrasonic scan to verify its depth and extent.",
+  "rag_prompt": "You answer questions about steel crack inspection and repair using ONLY the numbered sources below.\n\nSOURCES:\n[1] (FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf, page 45)\ncompletes the full-thickness repair. 6. Grind both sides of the new weld smooth to be flush with the existing material. 7. If necessary, prime and paint the bare surfaces. Document the location and repair procedure for inclusion in the bridge file for use during future inspections.\n\n[2] (FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf, page 121)\ndepth of the crack is greater than what can be repaired using surface treatments, splice plates will have to be designed and installed. First assume the flange is completely severed and calculate the required area of the splice plates needed to restore the lost area. Assume the splice plate will be made from the same strength material as the girder. 225.11)94.0()975.11( inininAf =⋅= Since bolts will be used to attach the doubler plates, and extra area of plate needs to be added on to account for the net section loss due to the bolt holes in the girder flange. Assume two rows of 22mm (7/8 inch) bolts will be used so: 22 13)94.0)(9375.0)(2()25.11( ininininAplates =+= Use two 4.0 x 0.75 in. (101.6 x 19.1 mm) plates above the flange and one 10.0 x 1.0 in. (254.0 x 25.4 mm) plate below the flange which gives a cross-sectional area of the plate to be 13.0 in.2 (8387 mm2). Determine the number of A490 bolts for a slip critical connection to develop the strength of the doubler plates. boltsplanesslipksi ksiinbolts 3.22) 2)(21)(875.0(25. )50)(25.11(# 2 2 == π To maintain a symmetric bolt pattern, two rows of 12 bolts will be required on each side of the crack. This splice plate detail will be able to transmit the flange force even if the\n\n[3] (FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf, page 44)\nof enbrittlement cracking.(2) Procedure 1. Identify crack tips with dye penetrant or magnetic particle testing as shown in Figure 8 and Figure 10 respectively. 2. Grind or air arc gouge the length of the crack, through three-quarter the thickness of the cracked material. Make sure the channel has a distinct V- or U-shape before proceeding to the next step.\n\n[4] (FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf, page 13)\nFigure 1 shows the surface of a common fatigue crack. This crack originated at the toe of a repair butt weld in the flange of a welded built-up I-girder (hence the access hole cut into the web). The appearance of a fatigue crack is typically smooth and silky, as shown in Figure 1. Fatigue surfaces usually show distinct striations outlining the shape of the crack as it grew (as seen in Figure 1) and these point back to the origination point of the crack Photo. Typical fatigue crack across a repaired flange butt weld in a welded I-girder test Figure 1. specimen. The arrows show the direction crack growth and the fatigue striations show how the crack grew elliptically through the flange. Photo courtesy of US Coast Guard.(8)\n\n[5] (FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf, page 28)\nfield becomes disrupted at a crack and the lines of flux must flow around the crack. This creates a concentration of the magnetic field around the crack. A fine iron filling powder is sprinkled in the area of interest while the yoke is magnetized, and the powder is only attracted to areas with a magnetic concentration, like the crack shown in Figure 10. The technique is good at finding exposed cracks, and in some circumstances cracks that have not yet propagated to the surface. Magnetic particle testing can work through paint, but not reliably and is not recommended. Paint should be removed to provide optimum results. Other nondestructive techniques can be used, but the availability becomes more limited and cost will increase over dye penetrant and magnetic particle testing. Typically this is because other techniques will require the use of expensive transducers and electronics and highly trained operators. Other techniques that have been successively implemented are eddy current, ultrasonic testing (either manual or automatic), and time-to-flight-diffraction. Photo. These two pictures show how cracks can sometimes be found from Figure 7. discoloration or rust staining. Photo courtesy of the Iowa Department of Transportation.\n\n[6] (HSE_Best_Practice_NDT.pdf, page 11)\nprocedure should define a level of surface finish which is commensurate with the minimum size of defect that is required to be detected. /g183/g32 The operator should be satisfied that, as a minimum, the surface finish of the component meets the requirements of the appropriate inspection procedure and is satisfactory for inspection. /g183/g32 Mechanical cleaning should be applied with care prior to dye penetrant inspection to avoid closing any defects. The use of acid etching should be considered if it is judged necessary to re-open any defects. 4.5 Cleaning Cleaning is crucial to the success of both dye penetrant and magnetic particle inspections. For both methods, the inspection procedure should specify the cleaning requirements for the particular inspection and the operator should check that what has been achieved is satisfactory. A note should be made in the inspection report of any problems.\n\nQUESTION: How should a surface crack in steel be inspected and repaired? (1 vertical surface crack(s) found on the photo)\n\nINSTRUCTIONS:\n- Use only facts found in the sources above.\n- Write two parts with these headings: \"Inspection\" and \"Repair\".\n- Each part has at most 6 numbered steps in simple English. Do not repeat a step.\n- End EVERY step with the number of the source it came from in square brackets.\n  Example: \"1. Clean the surface before dye penetrant testing [2].\"\n- If the sources do not cover something, write \"not covered by the sources\".\n",
+  "rag_answer": "**Inspection**\n\n1. Identify the crack tip using dye penetrant or magnetic particle testing [3], [5].\n2. Apply magnetic particle testing to detect exposed cracks; ensure paint is removed for optimal results [5].\n3. Perform dye penetrant inspection to locate surface cracks; clean the surface properly before inspection [2].\n4. Check the surface finish to meet the requirements of the inspection method [6].\n5. Ensure the surface is free of debris and contaminants to allow accurate detection [6].\n6. Verify the integrity of the inspection process and document findings [5].\n\n**Repair**\n\n1. Grind or air arc gouge the crack to remove the damaged material, ensuring a V-shaped or U-shaped profile [3], [1].\n2. Complete the full-thickness repair by applying a new weld [1].\n3. Smooth both sides of the new weld to match the original surface [1].\n4. Prime and paint the bare surfaces if necessary [1].\n5. Install splice plates to restore the lost area; calculate the required area based on the flange separation [2].\n6. Attach doubler plates with bolts; determine the number of bolts based on the load requirement [2].\n\nA qualified inspector or engineer must confirm the method and acceptance criteria.",
+  "qwen_peak_gb": 1.73,
+  "severity": "Medium",
+  "depth_limitation": "Depth Pro estimates the distance from the camera to the visible surface (in metres). It does NOT measure the physical depth of the crack into the steel. Measuring real crack depth needs calibration or a suitable method such as ultrasonic testing."
+}

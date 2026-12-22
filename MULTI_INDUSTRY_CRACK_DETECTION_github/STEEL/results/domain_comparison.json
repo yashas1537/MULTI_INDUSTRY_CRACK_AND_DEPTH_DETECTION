@@ -1,0 +1,190 @@
+{
+  "PROJECT\\STEEL_CRACK_AI\\checkpoints\\protected_baseline\\experiment1_best_protected.pt": {
+    "ours": {
+      "images": 530,
+      "conf=0.15": {
+        "precision": 0.8427,
+        "recall": 0.8939,
+        "iou": 0.7661,
+        "f1": 0.8675
+      },
+      "conf=0.25": {
+        "precision": 0.8577,
+        "recall": 0.8765,
+        "iou": 0.7652,
+        "f1": 0.867
+      }
+    },
+    "zenodo": {
+      "images": 1865,
+      "conf=0.15": {
+        "precision": 0.3757,
+        "recall": 0.1588,
+        "iou": 0.1256,
+        "f1": 0.2232
+      },
+      "conf=0.25": {
+        "precision": 0.4058,
+        "recall": 0.132,
+        "iou": 0.1106,
+        "f1": 0.1992
+      }
+    },
+    "csb": {
+      "images": 280,
+      "conf=0.15": {
+        "precision": 0.5004,
+        "recall": 0.5839,
+        "iou": 0.3688,
+        "f1": 0.5389
+      },
+      "conf=0.25": {
+        "precision": 0.5287,
+        "recall": 0.5334,
+        "iou": 0.3615,
+        "f1": 0.531
+      }
+    }
+  },
+  "PROJECT\\STEEL_CRACK_AI\\checkpoints\\experiment4\\experiment4_best.pt": {
+    "ours": {
+      "images": 530,
+      "conf=0.15": {
+        "precision": 0.8627,
+        "recall": 0.8906,
+        "iou": 0.78,
+        "f1": 0.8764
+      },
+      "conf=0.25": {
+        "precision": 0.8729,
+        "recall": 0.8751,
+        "iou": 0.7762,
+        "f1": 0.874
+      }
+    },
+    "zenodo": {
+      "images": 1865,
+      "conf=0.15": {
+        "precision": 0.2616,
+        "recall": 0.3095,
+        "iou": 0.1652,
+        "f1": 0.2835
+      },
+      "conf=0.25": {
+        "precision": 0.371,
+        "recall": 0.2724,
+        "iou": 0.1864,
+        "f1": 0.3142
+      }
+    },
+    "csb": {
+      "images": 280,
+      "conf=0.15": {
+        "precision": 0.4968,
+        "recall": 0.5473,
+        "iou": 0.3521,
+        "f1": 0.5208
+      },
+      "conf=0.25": {
+        "precision": 0.5504,
+        "recall": 0.5181,
+        "iou": 0.364,
+        "f1": 0.5338
+      }
+    }
+  },
+  "PROJECT\\STEEL_CRACK_AI\\checkpoints\\experiment5\\experiment5_best.pt": {
+    "ours": {
+      "images": 530,
+      "conf=0.15": {
+        "precision": 0.8527,
+        "recall": 0.8756,
+        "iou": 0.7605,
+        "f1": 0.864
+      },
+      "conf=0.25": {
+        "precision": 0.8638,
+        "recall": 0.8611,
+        "iou": 0.7582,
+        "f1": 0.8624
+      }
+    },
+    "zenodo": {
+      "images": 1865,
+      "conf=0.15": {
+        "precision": 0.8885,
+        "recall": 0.8671,
+        "iou": 0.782,
+        "f1": 0.8777
+      },
+      "conf=0.25": {
+        "precision": 0.8978,
+        "recall": 0.8551,
+        "iou": 0.7793,
+        "f1": 0.876
+      }
+    },
+    "csb": {
+      "images": 280,
+      "conf=0.15": {
+        "precision": 0.5714,
+        "recall": 0.7892,
+        "iou": 0.4957,
+        "f1": 0.6628
+      },
+      "conf=0.25": {
+        "precision": 0.595,
+        "recall": 0.7603,
+        "iou": 0.501,
+        "f1": 0.6676
+      }
+    }
+  },
+  "PROJECT\\STEEL_CRACK_AI\\checkpoints\\experiment6\\experiment6_best.pt": {
+    "ours": {
+      "images": 530,
+      "conf=0.15": {
+        "precision": 0.8587,
+        "recall": 0.88,
+        "iou": 0.7686,
+        "f1": 0.8692
+      },
+      "conf=0.25": {
+        "precision": 0.8807,
+        "recall": 0.8713,
+        "iou": 0.7793,
+        "f1": 0.8759
+      }
+    },
+    "zenodo": {
+      "images": 1865,
+      "conf=0.15": {
+        "precision": 0.8939,
+        "recall": 0.8619,
+        "iou": 0.7818,
+        "f1": 0.8776
+      },
+      "conf=0.25": {
+        "precision": 0.8991,
+        "recall": 0.8498,
+        "iou": 0.7758,
+        "f1": 0.8737
+      }
+    },
+    "csb": {
+      "images": 280,
+      "conf=0.15": {
+        "precision": 0.5761,
+        "recall": 0.7867,
+        "iou": 0.4983,
+        "f1": 0.6651
+      },
+      "conf=0.25": {
+        "precision": 0.6328,
+        "recall": 0.7372,
+        "iou": 0.5163,
+        "f1": 0.681
+      }
+    }
+  }
+}

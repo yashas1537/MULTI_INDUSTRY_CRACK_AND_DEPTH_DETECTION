@@ -1,0 +1,20 @@
+{
+  "_help": "Rule-based severity. Each measurement gives points: the highest threshold reached wins ([threshold, points]). Points are added up and the total picks the level. An override can raise the level for one very bad measurement. Sizes are normalised to a 512-px short side. Edit and restart the app to change. Calibrated on the 530 Test images (YOLO predictions): Low 49%, Medium 41%, High 8%, Critical 1%, None 1% - see results/app/severity_calibration.md.",
+  "version": "1.0 (calibrated 11 Dec 2026)",
+  "metrics": {
+    "crack_count":        {"label": "Number of cracks",                    "unit": "",        "thresholds": [[3, 1], [6, 2], [10, 3]]},
+    "longest_length_pct": {"label": "Longest crack (% of image diagonal)", "unit": "%",       "thresholds": [[25, 1], [50, 2], [70, 3]]},
+    "max_width_px":       {"label": "Widest crack (mean width)",           "unit": "px @512", "thresholds": [[9, 1], [14, 2], [22, 3]]},
+    "total_area_pct":     {"label": "Total crack area (% of image)",       "unit": "%",       "thresholds": [[1, 1], [2, 2], [4, 3]]},
+    "branch_points":      {"label": "Branch points (crack splits)",        "unit": "",        "thresholds": [[1, 1], [3, 2], [6, 3]]}
+  },
+  "levels": [
+    {"name": "Low", "min_score": 0},
+    {"name": "Medium", "min_score": 4},
+    {"name": "High", "min_score": 7},
+    {"name": "Critical", "min_score": 10}
+  ],
+  "overrides": [
+    {"metric": "max_width_px", "gte": 30, "min_level": "High", "reason": "a crack is very wide (mean width ≥ 30 px at 512-px scale)"}
+  ]
+}

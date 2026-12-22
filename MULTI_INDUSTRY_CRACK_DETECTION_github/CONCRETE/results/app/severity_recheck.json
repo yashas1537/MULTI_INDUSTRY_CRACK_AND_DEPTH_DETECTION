@@ -1,0 +1,64 @@
+{
+ "old": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\CONCRETE\\PROJECT\\CONCRETE_CRACK_AI\\checkpoints\\concrete2\\concrete2_best.pt",
+ "new": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\CONCRETE\\PROJECT\\CONCRETE_CRACK_AI\\checkpoints\\concrete4\\concrete4_best.pt",
+ "confidence": 0.05,
+ "rules_version": "concrete 1.0 (calibrated 13 Dec 2026, concrete2 @0.05)",
+ "splits": {
+  "Validation": {
+   "images": 1500,
+   "same_level_pct": 83.6,
+   "two_or_more_levels_apart": 14,
+   "shares_old_new_pct": {
+    "None": [
+     30.9,
+     30.5
+    ],
+    "Low": [
+     31.1,
+     31.4
+    ],
+    "Medium": [
+     29.7,
+     29.5
+    ],
+    "High": [
+     7.5,
+     7.9
+    ],
+    "Critical": [
+     0.7,
+     0.7
+    ]
+   },
+   "max_share_change_pts": 0.40000000000000036
+  },
+  "Test": {
+   "images": 1245,
+   "same_level_pct": 81.8,
+   "two_or_more_levels_apart": 6,
+   "shares_old_new_pct": {
+    "None": [
+     30.7,
+     30.2
+    ],
+    "Low": [
+     26.2,
+     26.3
+    ],
+    "Medium": [
+     30.8,
+     30.0
+    ],
+    "High": [
+     9.9,
+     11.2
+    ],
+    "Critical": [
+     2.4,
+     2.2
+    ]
+   },
+   "max_share_change_pts": 1.299999999999999
+  }
+ }
+}

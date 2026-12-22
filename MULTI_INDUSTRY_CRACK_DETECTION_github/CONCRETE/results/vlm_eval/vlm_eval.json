@@ -1,0 +1,132 @@
+{
+ "model": "PROJECT/CONCRETE_CRACK_AI/checkpoints/concrete4/concrete4_best.pt",
+ "conf": 0.05,
+ "n_per_level": 8,
+ "levels": {
+  "val": {
+   "Low": 8,
+   "Medium": 8,
+   "High": 8
+  },
+  "test": {
+   "Low": 8,
+   "Medium": 8,
+   "High": 8
+  }
+ },
+ "candidates": {
+  "2B|current": {
+   "val": {
+    "pictures": 24,
+    "exact": 0.333,
+    "within_one": 0.917,
+    "answers": {
+     "Low": 0,
+     "Medium": 20,
+     "High": 4,
+     "Not stated": 0
+    },
+    "medium_share": 0.833
+   },
+   "test": {
+    "pictures": 24,
+    "exact": 0.292,
+    "within_one": 1.0,
+    "answers": {
+     "Low": 0,
+     "Medium": 21,
+     "High": 3,
+     "Not stated": 0
+    },
+    "medium_share": 0.875
+   },
+   "seconds_per_picture": 13.0,
+   "gpu_peak_gb": 1.96
+  },
+  "2B|new": {
+   "val": {
+    "pictures": 24,
+    "exact": 0.333,
+    "within_one": 0.917,
+    "answers": {
+     "Low": 0,
+     "Medium": 12,
+     "High": 12,
+     "Not stated": 0
+    },
+    "medium_share": 0.5
+   },
+   "test": {
+    "pictures": 24,
+    "exact": 0.333,
+    "within_one": 0.917,
+    "answers": {
+     "Low": 0,
+     "Medium": 12,
+     "High": 12,
+     "Not stated": 0
+    },
+    "medium_share": 0.5
+   },
+   "seconds_per_picture": 16.4,
+   "gpu_peak_gb": 1.97
+  },
+  "4B|current": {
+   "val": {
+    "pictures": 24,
+    "exact": 0.5,
+    "within_one": 0.833,
+    "answers": {
+     "Low": 1,
+     "Medium": 14,
+     "High": 9,
+     "Not stated": 0
+    },
+    "medium_share": 0.583
+   },
+   "test": {
+    "pictures": 24,
+    "exact": 0.375,
+    "within_one": 0.792,
+    "answers": {
+     "Low": 0,
+     "Medium": 14,
+     "High": 10,
+     "Not stated": 0
+    },
+    "medium_share": 0.583
+   },
+   "seconds_per_picture": 29.2,
+   "gpu_peak_gb": 3.36
+  },
+  "4B|new": {
+   "val": {
+    "pictures": 24,
+    "exact": 0.5,
+    "within_one": 0.75,
+    "answers": {
+     "Low": 0,
+     "Medium": 6,
+     "High": 18,
+     "Not stated": 0
+    },
+    "medium_share": 0.25
+   },
+   "test": {
+    "pictures": 24,
+    "exact": 0.5,
+    "within_one": 0.833,
+    "answers": {
+     "Low": 0,
+     "Medium": 8,
+     "High": 16,
+     "Not stated": 0
+    },
+    "medium_share": 0.333
+   },
+   "seconds_per_picture": 21.3,
+   "gpu_peak_gb": 3.38
+  }
+ },
+ "chosen_on_val": "4B|current"
+}

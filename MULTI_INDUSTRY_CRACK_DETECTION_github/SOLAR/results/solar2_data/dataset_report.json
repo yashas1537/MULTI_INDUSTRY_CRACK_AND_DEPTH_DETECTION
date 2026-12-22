@@ -1,0 +1,210 @@
+{
+ "bits": 20,
+ "names": [
+  "Bird Drop",
+  "Defective",
+  "Dusty",
+  "Non Defective",
+  "Physical Damage",
+  "Snow"
+ ],
+ "electrical": {
+  "boxes_all_copies": 77,
+  "boxes_once_per_source_picture": 28,
+  "decision": "mapped to Defective"
+ },
+ "dfs_train_mosaics_not_used": 12626,
+ "leaks": 0,
+ "solar1_test_with_flipcopy_in_solar1_train": 99,
+ "per_source": {
+  "solar1": {
+   "solar1_train_flipcopy_of_val_test": 254,
+   "train": 1277,
+   "val": 329,
+   "test": 328
+  },
+  "dfs": {
+   "new_train": 1124,
+   "new_test": 140,
+   "new_val": 136
+  },
+  "pvfaults": {
+   "drop_copy_of_solar1_train": 690,
+   "drop_dup_of_solar1_val_test": 992
+  },
+  "cracks": {
+   "drop_no_usable_label": 99,
+   "new_train": 204,
+   "drop_dup_of_solar1_val_test": 54,
+   "new_val": 24,
+   "new_test": 24,
+   "drop_copy_of_solar1_train": 54
+  },
+  "damage": {
+   "new_train": 5,
+   "drop_dup_of_solar1_val_test": 42,
+   "drop_copy_of_solar1_train": 40
+  },
+  "fault": {
+   "new_train": 1116,
+   "new_val": 139,
+   "drop_copy_of_solar1_train": 504,
+   "new_test": 139,
+   "drop_dup_of_solar1_val_test": 865
+  },
+  "birddrop": {
+   "new_train": 173,
+   "new_test": 21,
+   "new_val": 22,
+   "drop_no_usable_label": 24
+  }
+ },
+ "list_lengths": {
+  "train": 5276,
+  "val": 650,
+  "test_old": 328,
+  "test_old_clean": 229,
+  "test_dfs": 140,
+  "test_new_all": 324,
+  "test_cracks": 24,
+  "test_fault": 139,
+  "test_birddrop": 21
+ },
+ "unique_train_pictures": 3899,
+ "boxes": {
+  "train": {
+   "Non Defective": 1761,
+   "Defective": 1862,
+   "Dusty": 2419,
+   "Bird Drop": 2939,
+   "Physical Damage": 2292,
+   "Snow": 2588
+  },
+  "val": {
+   "Defective": 407,
+   "Physical Damage": 439,
+   "Non Defective": 389,
+   "Dusty": 365,
+   "Bird Drop": 611,
+   "Snow": 470
+  },
+  "test_old": {
+   "Defective": 207,
+   "Physical Damage": 345,
+   "Non Defective": 413,
+   "Dusty": 271,
+   "Bird Drop": 190,
+   "Snow": 179
+  },
+  "test_dfs": {
+   "Bird Drop": 41,
+   "Non Defective": 27,
+   "Dusty": 23,
+   "Defective": 7,
+   "Physical Damage": 8,
+   "Snow": 34
+  },
+  "test_new_all": {
+   "Bird Drop": 351,
+   "Non Defective": 90,
+   "Dusty": 189,
+   "Defective": 150,
+   "Physical Damage": 77,
+   "Snow": 231
+  },
+  "test_cracks": {
+   "Physical Damage": 36
+  },
+  "test_fault": {
+   "Snow": 197,
+   "Non Defective": 63,
+   "Defective": 143,
+   "Dusty": 166,
+   "Physical Damage": 33,
+   "Bird Drop": 151
+  },
+  "test_birddrop": {
+   "Bird Drop": 159
+  }
+ },
+ "pictures_per_class": {
+  "train": {
+   "Non Defective": 927,
+   "Bird Drop": 756,
+   "Physical Damage": 930,
+   "Dusty": 956,
+   "Defective": 1022,
+   "Snow": 622
+  },
+  "val": {
+   "Physical Damage": 193,
+   "Defective": 196,
+   "Non Defective": 158,
+   "Bird Drop": 109,
+   "Dusty": 148,
+   "Snow": 89
+  },
+  "test_old": {
+   "Physical Damage": 141,
+   "Defective": 122,
+   "Non Defective": 94,
+   "Bird Drop": 20,
+   "Dusty": 72,
+   "Snow": 25
+  },
+  "test_dfs": {
+   "Bird Drop": 41,
+   "Non Defective": 27,
+   "Dusty": 23,
+   "Defective": 7,
+   "Physical Damage": 8,
+   "Snow": 34
+  },
+  "test_cracks": {
+   "Physical Damage": 24
+  },
+  "test_fault": {
+   "Snow": 24,
+   "Non Defective": 32,
+   "Defective": 74,
+   "Dusty": 58,
+   "Physical Damage": 22,
+   "Bird Drop": 26
+  },
+  "test_birddrop": {
+   "Bird Drop": 21
+  }
+ },
+ "sources": {
+  "dfs": {
+   "title": "Detection for defects in solar panels v10",
+   "url": "https://universe.roboflow.com/defects-kgig6/detection-for-defects-in-solar-panels",
+   "licence": "CC BY 4.0"
+  },
+  "pvfaults": {
+   "title": "pv_faults_yolo v1",
+   "url": "https://universe.roboflow.com/superfly/pv_faults_yolo",
+   "licence": "CC BY 4.0"
+  },
+  "cracks": {
+   "title": "Solar Panel Cracks v1",
+   "url": "https://universe.roboflow.com/ali-rwfnz/solar-panel-cracks",
+   "licence": "CC BY 4.0"
+  },
+  "damage": {
+   "title": "Solar Panel Damage Detection v4",
+   "url": "https://universe.roboflow.com/solar-panel-damage-classification-crto7/solar-panel-damage-detection-7o9c4",
+   "licence": "CC BY 4.0"
+  },
+  "fault": {
+   "title": "Solar Panel Fault Dataset v1",
+   "url": "https://universe.roboflow.com/yolo-fisdp/solar-panel-fault-dataset-nzzte",
+   "licence": "CC BY 4.0"
+  },
+  "birddrop": {
+   "title": "Bird Drop Detection v1",
+   "url": "https://universe.roboflow.com/research-smnje/bird-drop-detection-aiuff",
+   "licence": "CC BY 4.0"
+  }
+ }
+}

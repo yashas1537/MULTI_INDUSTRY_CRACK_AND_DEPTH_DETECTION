@@ -1,0 +1,72 @@
+{
+ "questions": 120,
+ "k": 6,
+ "methods": {
+  "dense (current)": {
+   "val": {
+    "recall_at_6": 0.917,
+    "mrr": 0.701,
+    "n": 60
+   },
+   "test": {
+    "recall_at_6": 0.85,
+    "mrr": 0.657,
+    "n": 60
+   },
+   "seconds_per_question": 0.017
+  },
+  "bm25": {
+   "val": {
+    "recall_at_6": 0.883,
+    "mrr": 0.762,
+    "n": 60
+   },
+   "test": {
+    "recall_at_6": 0.8,
+    "mrr": 0.633,
+    "n": 60
+   },
+   "seconds_per_question": 0.004
+  },
+  "hybrid": {
+   "val": {
+    "recall_at_6": 0.883,
+    "mrr": 0.784,
+    "n": 60
+   },
+   "test": {
+    "recall_at_6": 0.867,
+    "mrr": 0.703,
+    "n": 60
+   },
+   "seconds_per_question": 0.021
+  },
+  "dense+rerank": {
+   "val": {
+    "recall_at_6": 0.933,
+    "mrr": 0.838,
+    "n": 60
+   },
+   "test": {
+    "recall_at_6": 0.85,
+    "mrr": 0.707,
+    "n": 60
+   },
+   "seconds_per_question": 1.025
+  },
+  "hybrid+rerank": {
+   "val": {
+    "recall_at_6": 0.95,
+    "mrr": 0.854,
+    "n": 60
+   },
+   "test": {
+    "recall_at_6": 0.9,
+    "mrr": 0.746,
+    "n": 60
+   },
+   "seconds_per_question": 1.043
+  }
+ },
+ "chosen_on_val": "hybrid+rerank"
+}

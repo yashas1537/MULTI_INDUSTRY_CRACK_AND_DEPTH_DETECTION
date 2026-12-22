@@ -1,0 +1,20 @@
+{
+  "_help": "Rule-based severity for CONCRETE. Each measurement gives points: the highest threshold reached wins ([threshold, points]). Points are added up and the total picks the level. An override can raise the level for one very bad measurement. Sizes are normalised to a 512-px short side. Edit and restart the app to change. Calibrated on the 1,500 concrete Validation images (CrackSeg9k + Ozgenel) with the app model concrete2 at conf 0.05: point thresholds kept from steel, level cut-offs raised by 1 (Medium 5, High 8, Critical 11) because crack pictures of concrete score higher on length. Shares among Validation images with a crack: Low 45%, Medium 43%, High 11%, Critical 1% - see results/app/severity_calibration_val.md. Test split only reported, never used to choose.",
+  "version": "concrete 1.0 (calibrated 13 Dec 2026, concrete2 @0.05)",
+  "metrics": {
+    "crack_count":        {"label": "Number of cracks",                    "unit": "",        "thresholds": [[3, 1], [6, 2], [10, 3]]},
+    "longest_length_pct": {"label": "Longest crack (% of image diagonal)", "unit": "%",       "thresholds": [[25, 1], [50, 2], [70, 3]]},
+    "max_width_px":       {"label": "Widest crack (mean width)",           "unit": "px @512", "thresholds": [[9, 1], [14, 2], [22, 3]]},
+    "total_area_pct":     {"label": "Total crack area (% of image)",       "unit": "%",       "thresholds": [[1, 1], [2, 2], [4, 3]]},
+    "branch_points":      {"label": "Branch points (crack splits)",        "unit": "",        "thresholds": [[1, 1], [3, 2], [6, 3]]}
+  },
+  "levels": [
+    {"name": "Low", "min_score": 0},
+    {"name": "Medium", "min_score": 5},
+    {"name": "High", "min_score": 8},
+    {"name": "Critical", "min_score": 11}
+  ],
+  "overrides": [
+    {"metric": "max_width_px", "gte": 30, "min_level": "High", "reason": "a crack is very wide (mean width ≥ 30 px at 512-px scale)"}
+  ]
+}

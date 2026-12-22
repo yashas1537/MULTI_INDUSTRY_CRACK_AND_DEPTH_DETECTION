@@ -1,0 +1,75 @@
+# ---------- Python environments and caches
+.venv/
+venv/
+.venv_from_other_laptop_*/
+__pycache__/
+*.pyc
+*.pyo
+
+# ---------- Big model / data folders (download them - see README.md)
+models/
+models_data/
+DATASET/
+datasets/
+app_data/
+BACKUPS/
+restored_from_backups/
+original_zip_files/
+big_crack_examples/
+runs/
+PROJECT/recovery_notebook/
+# Depth Pro code is downloaded from GitHub (apple/ml-depth-pro), not stored here
+**/models/depth/
+
+# ---------- RAG search index (rebuilt automatically from rag_documents/ on first run)
+results/rag/index/
+*/results/rag/index/
+
+# ---------- Model weights: ignore all, except the 3 app models
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.npy
+*.index
+!STEEL/PROJECT/STEEL_CRACK_AI/checkpoints/experiment7/experiment7_best.pt
+!CONCRETE/PROJECT/CONCRETE_CRACK_AI/checkpoints/concrete4/concrete4_best.pt
+!SOLAR/PROJECT/SOLAR_CRACK_AI/checkpoints/solar2/solar2_best.pt
+
+# ---------- Archives and big media
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.mp4
+*.avi
+*.mov
+
+# ---------- Logs, databases, temp files
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.tmp
+*.bak
+*.before_*
+*before_*.json
+tmp/
+edge_profile*/
+
+# ---------- Secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*password*
+
+# ---------- Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,250 @@
+{
+ "model_A": "PROJECT/STEEL_CRACK_AI/checkpoints/experiment7/experiment7_best.pt",
+ "model_B": "PROJECT\\STEEL_CRACK_AI\\checkpoints\\experiment6\\experiment6_best.pt",
+ "app_conf": 0.25,
+ "tiles_extra_conf": 0.4,
+ "current": [
+  "A",
+  "max",
+  0.25
+ ],
+ "chosen": [
+  "A+flipLR+flipUD",
+  "max",
+  0.4
+ ],
+ "chosen_without_B": [
+  "A+flipLR+flipUD",
+  "max",
+  0.4
+ ],
+ "val_mean_f1": {
+  "current": 0.73,
+  "chosen": 0.7398,
+  "chosen_without_B": 0.7398
+ },
+ "top10_val": [
+  [
+   "A+flipLR+flipUD",
+   "max",
+   0.4,
+   0.7398
+  ],
+  [
+   "A+flipLR+flipUD",
+   "mean",
+   0.3,
+   0.7394
+  ],
+  [
+   "A+flipLR+flipUD",
+   "mean",
+   0.25,
+   0.7392
+  ],
+  [
+   "A+flipLR+flipUD",
+   "max",
+   0.35,
+   0.7385
+  ],
+  [
+   "A+flipLR+flipUD",
+   "max",
+   0.45,
+   0.7379
+  ],
+  [
+   "A+flipLR",
+   "mean",
+   0.25,
+   0.7368
+  ],
+  [
+   "A+flipLR",
+   "mean",
+   0.3,
+   0.7365
+  ],
+  [
+   "A+flipLR+flipUD",
+   "mean",
+   0.2,
+   0.7363
+  ],
+  [
+   "A+flipLR+flipUD",
+   "mean",
+   0.35,
+   0.7353
+  ],
+  [
+   "A+flipLR",
+   "max",
+   0.35,
+   0.7351
+  ]
+ ],
+ "sets": {
+  "val:steel_ours_val": {
+   "current": {
+    "precision": 0.9124,
+    "recall": 0.8869,
+    "iou": 0.8173,
+    "f1": 0.8994
+   },
+   "chosen": {
+    "precision": 0.8865,
+    "recall": 0.9096,
+    "iou": 0.8147,
+    "f1": 0.8979
+   },
+   "chosen_without_B": {
+    "precision": 0.8865,
+    "recall": 0.9096,
+    "iou": 0.8147,
+    "f1": 0.8979
+   }
+  },
+  "val:zenodo_val": {
+   "current": {
+    "precision": 0.9105,
+    "recall": 0.8164,
+    "iou": 0.7557,
+    "f1": 0.8609
+   },
+   "chosen": {
+    "precision": 0.8971,
+    "recall": 0.8246,
+    "iou": 0.7534,
+    "f1": 0.8593
+   },
+   "chosen_without_B": {
+    "precision": 0.8971,
+    "recall": 0.8246,
+    "iou": 0.7534,
+    "f1": 0.8593
+   }
+  },
+  "val:csb_tiles_val": {
+   "current": {
+    "precision": 0.6651,
+    "recall": 0.7281,
+    "iou": 0.5328,
+    "f1": 0.6952
+   },
+   "chosen": {
+    "precision": 0.6786,
+    "recall": 0.7627,
+    "iou": 0.5603,
+    "f1": 0.7182
+   },
+   "chosen_without_B": {
+    "precision": 0.6786,
+    "recall": 0.7627,
+    "iou": 0.5603,
+    "f1": 0.7182
+   }
+  },
+  "val:csb_full_val": {
+   "current": {
+    "precision": 0.4233,
+    "recall": 0.5149,
+    "iou": 0.3026,
+    "f1": 0.4646
+   },
+   "chosen": {
+    "precision": 0.4596,
+    "recall": 0.5109,
+    "iou": 0.3192,
+    "f1": 0.4839
+   },
+   "chosen_without_B": {
+    "precision": 0.4596,
+    "recall": 0.5109,
+    "iou": 0.3192,
+    "f1": 0.4839
+   }
+  },
+  "test:steel_ours_test": {
+   "current": {
+    "precision": 0.8876,
+    "recall": 0.862,
+    "iou": 0.7772,
+    "f1": 0.8746
+   },
+   "chosen": {
+    "precision": 0.8698,
+    "recall": 0.8887,
+    "iou": 0.7843,
+    "f1": 0.8791
+   },
+   "chosen_without_B": {
+    "precision": 0.8698,
+    "recall": 0.8887,
+    "iou": 0.7843,
+    "f1": 0.8791
+   }
+  },
+  "test:zenodo_test": {
+   "current": {
+    "precision": 0.9029,
+    "recall": 0.8447,
+    "iou": 0.7744,
+    "f1": 0.8729
+   },
+   "chosen": {
+    "precision": 0.8828,
+    "recall": 0.8641,
+    "iou": 0.7752,
+    "f1": 0.8733
+   },
+   "chosen_without_B": {
+    "precision": 0.8828,
+    "recall": 0.8641,
+    "iou": 0.7752,
+    "f1": 0.8733
+   }
+  },
+  "test:csb_tiles_test": {
+   "current": {
+    "precision": 0.6665,
+    "recall": 0.7474,
+    "iou": 0.544,
+    "f1": 0.7046
+   },
+   "chosen": {
+    "precision": 0.657,
+    "recall": 0.7402,
+    "iou": 0.5339,
+    "f1": 0.6961
+   },
+   "chosen_without_B": {
+    "precision": 0.657,
+    "recall": 0.7402,
+    "iou": 0.5339,
+    "f1": 0.6961
+   }
+  },
+  "test:csb_full_test": {
+   "current": {
+    "precision": 0.2698,
+    "recall": 0.4205,
+    "iou": 0.1967,
+    "f1": 0.3287
+   },
+   "chosen": {
+    "precision": 0.3178,
+    "recall": 0.3993,
+    "iou": 0.215,
+    "f1": 0.3539
+   },
+   "chosen_without_B": {
+    "precision": 0.3178,
+    "recall": 0.3993,
+    "iou": 0.215,
+    "f1": 0.3539
+   }
+  }
+ }
+}

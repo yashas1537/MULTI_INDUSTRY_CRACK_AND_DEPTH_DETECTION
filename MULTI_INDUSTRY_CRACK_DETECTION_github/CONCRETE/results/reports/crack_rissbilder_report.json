@@ -1,0 +1,125 @@
+{
+  "path": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\CONCRETE\\results\\app_tests\\crack_rissbilder.png",
+  "yolo": {
+    "image": "D:\\MULTI_INDUSTRY_CRACK_DETECTION\\CONCRETE\\results\\app_tests\\crack_rissbilder.png",
+    "width": 400,
+    "height": 400,
+    "confidence_threshold": 0.25,
+    "crack_count": 1,
+    "crack_pixels": 319,
+    "crack_area_percent": 0.199,
+    "cracks": [
+      {
+        "confidence": 0.266,
+        "bbox_xyxy": [
+          0,
+          72,
+          56,
+          121
+        ],
+        "location": "top-left",
+        "orientation": "diagonal",
+        "area_px": 319,
+        "approx_length_px": 65.3,
+        "approx_mean_width_px": 4.9
+      }
+    ]
+  },
+  "depth_run": {
+    "device": "cuda (fp16)",
+    "estimated_focal_length_px": 977.6,
+    "gpu_peak_gb": 3.69
+  },
+  "depth_stats": {
+    "crack_pixels": 319,
+    "surrounding_pixels": 3305,
+    "crack_region": {
+      "min_m": 1.1522,
+      "mean_m": 1.1569,
+      "median_m": 1.1573,
+      "max_m": 1.1608,
+      "std_m": 0.00232
+    },
+    "surrounding_surface": {
+      "min_m": 1.1438,
+      "mean_m": 1.1566,
+      "median_m": 1.1565,
+      "max_m": 1.1705,
+      "std_m": 0.00663
+    },
+    "whole_image": {
+      "min_m": 1.1074,
+      "mean_m": 1.2652,
+      "median_m": 1.2601,
+      "max_m": 1.5033,
+      "std_m": 0.07981
+    },
+    "median_difference_crack_minus_surface_mm": 0.81,
+    "robust_z_score": 0.102,
+    "interpretation": "No meaningful distance difference between crack and surrounding surface"
+  },
+  "rag_question": "How should a crack in concrete be inspected and repaired? (1 diagonal surface crack(s) found on the photo)",
+  "rag_hits": [
+    {
+      "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+      "page": 7,
+      "text": "of concrete defi- ciencies that may be found, such as cracking, surface problems (disintegration and spalling), and joint deterioration. Cracks are usually mapped on fold-out sketches of the monolith surfaces. Mapping must include inspection and delineating of pipe and electrical galleries, filling and emptying culverts (if possible), and other sim- ilar openings. Additionally, a condition survey will frequently include core drilling to obtain specimens for laboratory testing and analysis. Stowe and Thornton (1984), American Concrete Institute (ACI) 207.3R, and ACI 364.1R1 provide additional information on procedures for conducting condition surveys. a. Visual inspection. A visual inspection of the exposed concrete is the first step in an on-site examina- tion of a structure. The purpose of such an examination is to locate and define areas of distress or deterioration. It is important that the conditions observed be described in unambiguous terms that can later be understood by others who have not inspected the concrete. Terms typi- cally used during a visual inspection are listed by cate- gory in Table 2-1. Each of the categories of terms in the table is discussed in detail in the following subparagraphs. Additional descriptions may be found in Appendix B, ACI 116R, and ACI 201.1R. (1) Construction faults. Typical construction faults that may be found during a visual inspection include bug holes, evidence of cold joints,",
+      "score": 0.8818,
+      "title": "Evaluation and Repair of Concrete Structures (EM 1110-2-2002)",
+      "publisher": "US Army Corps of Engineers (public domain)",
+      "url": "https://www.damtoolbox.org/images/2/24/EM_1110-2-2002.pdf"
+    },
+    {
+      "source": "Project_summary_notes_concrete.md",
+      "page": 1,
+      "text": "image, a scale reference, member type, location and inspection history. YOLO confidence is not a structural severity score. Recommendation: Reject low-resolution or shadowed captures. Capture high-resolution perpendicular photos with standardized oblique illumination. (The note cites: ACI PRC-228.4-23; ISO 16311-2:2014) ## SEV005 - Concrete inspection evidence and documentation Record the image identifier, date, location, concrete member type, crack orientation and pattern, representative calibrated widths, visible spalling, displacement, exposed reinforcement, and changes from earlier inspections. Record water or corrosion staining only when actually visible. Do not estimate physical crack depth or capacity from a photo alone. Recommendation: Create a unified inspection dossier combining segmentation maps, thermal/moisture readings, and ultrasonic records. (The note cites: FEMA 306; ACI PRC-364.1-19; ISO 16311-2:2014)",
+      "score": 0.8812,
+      "title": "Project summary notes (written by the earlier project author - NOT the FEMA/ACI/ISO standards)",
+      "publisher": "earlier concrete project (knowledge_base.json)",
+      "url": ""
+    },
+    {
+      "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+      "page": 323,
+      "text": "approved. 3. At locations indicated on drawings, or as directed by COR. 4. Follow approved application instructions: 5. For vertical and overhead repair (stiff) material, apply repair material with sufficient pressure to ensure intimate contact with substrate. 6. For horizontal repair materials or repair materials contained by formwork, use placement methods to ensure intimate contact of repair material with substrate. Remove forms when repair mortar has reached sufficient strength so it is not damaged by form removal. For cementitious repair materials, use saturated-surface-dry (SSD). Presoak prepared concrete surface to SSD condition and surface dry immediately. Other repair materials may require different moisture conditions. Concrete Repair 03 81 14 - 11 18",
+      "score": 0.8772,
+      "title": "Guide to Concrete Repair, Second Edition (2015)",
+      "publisher": "US Bureau of Reclamation (public domain)",
+      "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/Guide2ConcreteRepair2015_Final.pdf"
+    },
+    {
+      "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+      "page": 79,
+      "text": "cut the concrete surface adjacent to the crack and to place the retaining cap flush with the original flow lines (Figure 6-8). Figure 6-8. Repair of crack by use of a retainer plate to hold mastic in place against external pressure 6-10. Gravity Soak a. Description. High molecular weight methacry- late (HMWM) is poured or sprayed onto any horizontal concrete surface and spread by broom or squeegee. The 6-7",
+      "score": 0.8763,
+      "title": "Evaluation and Repair of Concrete Structures (EM 1110-2-2002)",
+      "publisher": "US Army Corps of Engineers (public domain)",
+      "url": "https://www.damtoolbox.org/images/2/24/EM_1110-2-2002.pdf"
+    },
+    {
+      "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+      "page": 105,
+      "text": "cracks may need to be sealed using one of the crack sealing methods before the cavity is repaired. Lastly, shrinkage of repair mortars and concrete can be a significant issue for these materials (Vaysburd et al., 2014). Shrinkage can lead to cracking, which may reduce durability and weaken bond strength. As stated earlier, steps should be taken to select and/or proportion repair mortars that are as low shrinkage as possible (figure 74). This chapter contains detailed discussions of each of the standard repair methods. Detailed guide specifications are contained in the latest revision of Reclamation's Guide to Concrete Repair, Part II - Standard Specifications for Repair and Maintenance of Concrete, M-47 for:  Concrete removal, including hydrodemolition  Concrete repair, including small and large repairs  Concrete surface repair using polymer concrete (including epoxy mortar)  Crack repair using epoxy injection  Chemical grout to seal leaks I-87",
+      "score": 0.8759,
+      "title": "Guide to Concrete Repair, Second Edition (2015)",
+      "publisher": "US Bureau of Reclamation (public domain)",
+      "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/Guide2ConcreteRepair2015_Final.pdf"
+    },
+    {
+      "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+      "page": 168,
+      "text": "Guide to Concrete Repair, Part I: Reclamation's Methodology for Concrete Maintenance & Repair they will develop higher bond strength when bonding to dry concrete. Finally, successfully injecting resins into fine cracks that are partially plugged with calcite can be very difficult. Figure 111. Cleaning the surface of a crack using a small grinder prior to gluing on the port and sealing the face of the crack with epoxy resin. Figure 112. Using compressed air to clean dust and debris from the crack opening. I-150",
+      "score": 0.8758,
+      "title": "Guide to Concrete Repair, Second Edition (2015)",
+      "publisher": "US Bureau of Reclamation (public domain)",
+      "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/Guide2ConcreteRepair2015_Final.pdf"
+    }
+  ],
+  "vlm_prompt": "You are an assistant helping with visual screening of a concrete surface for cracks.\n\nImage 1 is the original photo. Image 2 is the same photo with the cracks found by the YOLO\nsegmentation model coloured red.\n\nYOLO MEASUREMENTS (trusted numbers, do not change them; sizes are in pixels, not millimetres):\n{\n  \"image_size_px\": \"400x400\",\n  \"number_of_detected_cracks\": 1,\n  \"total_crack_area_px\": 319,\n  \"crack_area_percent_of_image\": 0.199,\n  \"per_crack\": [\n    {\n      \"id\": 1,\n      \"location\": \"top-left\",\n      \"orientation\": \"diagonal\",\n      \"approx_length_px\": 65.3,\n      \"approx_mean_width_px\": 4.9,\n      \"area_px\": 319,\n      \"confidence\": 0.266\n    }\n  ]\n}\n\nRULES:\n- Base your answer on what you can see in the images and on the YOLO numbers above.\n- Do not invent measurements in millimetres; real size is unknown without a scale.\n- Physical crack depth cannot be seen or measured from a photo. Do not mention or guess depth.\n- If something is unclear, say so.\n\nWrite a short inspection description with these headings:\n1. Location - where the cracks are in the image.\n2. Shape - straight, curved, branched, continuous or broken.\n3. Size - length and width in pixels, using the YOLO numbers.\n4. Orientation - horizontal, vertical or diagonal.\n5. Severity - give an indicative visual severity (Low / Medium / High) and the reason, based only on\n   number, length, width and pattern of the cracks. This is an AI screening opinion only, not an\n   engineering decision.\n6. Note - one sentence saying a qualified inspector should confirm with a suitable test.\n",
+  "vlm_text": "1. Location: The crack is located in the upper-left quadrant of the image, positioned diagonally across the concrete surface.\n2. Shape: The crack is a single, continuous diagonal line with a slightly irregular but consistent path.\n3. Size: The crack has a length of approximately 65.3 pixels and a mean width of 4.9 pixels. The total area of the crack is 319 pixels².\n4. Orientation: The crack is oriented diagonally from the top-left to the bottom-right of the image.\n5. Severity: The crack is classified as Medium severity. It is a continuous diagonal crack with a moderate length and width, which could be indicative of structural stress or aging. While it is not extremely wide or deep, its presence and orientation suggest potential for further deterioration if not addressed.\n6. Note: A qualified inspector should confirm the crack's depth and extent using a non-destructive testing method such as a laser profilometer or a similar tool to ensure safety and structural integrity.",
+  "rag_prompt": "You answer questions about CONCRETE crack inspection and repair using ONLY the numbered sources below.\n\nSOURCES:\n[1] (USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf, page 7)\nof concrete defi- ciencies that may be found, such as cracking, surface problems (disintegration and spalling), and joint deterioration. Cracks are usually mapped on fold-out sketches of the monolith surfaces. Mapping must include inspection and delineating of pipe and electrical galleries, filling and emptying culverts (if possible), and other sim- ilar openings. Additionally, a condition survey will frequently include core drilling to obtain specimens for laboratory testing and analysis. Stowe and Thornton (1984), American Concrete Institute (ACI) 207.3R, and ACI 364.1R1 provide additional information on procedures for conducting condition surveys. a. Visual inspection. A visual inspection of the exposed concrete is the first step in an on-site examina- tion of a structure. The purpose of such an examination is to locate and define areas of distress or deterioration. It is important that the conditions observed be described in unambiguous terms that can later be understood by others who have not inspected the concrete. Terms typi- cally used during a visual inspection are listed by cate- gory in Table 2-1. Each of the categories of terms in the table is discussed in detail in the following subparagraphs. Additional descriptions may be found in Appendix B, ACI 116R, and ACI 201.1R. (1) Construction faults. Typical construction faults that may be found during a visual inspection include bug holes, evidence of cold joints,\n\n[2] (Project_summary_notes_concrete.md, page 1)\nimage, a scale reference, member type, location and inspection history. YOLO confidence is not a structural severity score. Recommendation: Reject low-resolution or shadowed captures. Capture high-resolution perpendicular photos with standardized oblique illumination. (The note cites: ACI PRC-228.4-23; ISO 16311-2:2014) ## SEV005 - Concrete inspection evidence and documentation Record the image identifier, date, location, concrete member type, crack orientation and pattern, representative calibrated widths, visible spalling, displacement, exposed reinforcement, and changes from earlier inspections. Record water or corrosion staining only when actually visible. Do not estimate physical crack depth or capacity from a photo alone. Recommendation: Create a unified inspection dossier combining segmentation maps, thermal/moisture readings, and ultrasonic records. (The note cites: FEMA 306; ACI PRC-364.1-19; ISO 16311-2:2014)\n\n[3] (USBR_Guide_to_Concrete_Repair_2015.pdf, page 323)\napproved. 3. At locations indicated on drawings, or as directed by COR. 4. Follow approved application instructions: 5. For vertical and overhead repair (stiff) material, apply repair material with sufficient pressure to ensure intimate contact with substrate. 6. For horizontal repair materials or repair materials contained by formwork, use placement methods to ensure intimate contact of repair material with substrate. Remove forms when repair mortar has reached sufficient strength so it is not damaged by form removal. For cementitious repair materials, use saturated-surface-dry (SSD). Presoak prepared concrete surface to SSD condition and surface dry immediately. Other repair materials may require different moisture conditions. Concrete Repair 03 81 14 - 11 18\n\n[4] (USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf, page 79)\ncut the concrete surface adjacent to the crack and to place the retaining cap flush with the original flow lines (Figure 6-8). Figure 6-8. Repair of crack by use of a retainer plate to hold mastic in place against external pressure 6-10. Gravity Soak a. Description. High molecular weight methacry- late (HMWM) is poured or sprayed onto any horizontal concrete surface and spread by broom or squeegee. The 6-7\n\n[5] (USBR_Guide_to_Concrete_Repair_2015.pdf, page 105)\ncracks may need to be sealed using one of the crack sealing methods before the cavity is repaired. Lastly, shrinkage of repair mortars and concrete can be a significant issue for these materials (Vaysburd et al., 2014). Shrinkage can lead to cracking, which may reduce durability and weaken bond strength. As stated earlier, steps should be taken to select and/or proportion repair mortars that are as low shrinkage as possible (figure 74). This chapter contains detailed discussions of each of the standard repair methods. Detailed guide specifications are contained in the latest revision of Reclamation's Guide to Concrete Repair, Part II - Standard Specifications for Repair and Maintenance of Concrete, M-47 for:  Concrete removal, including hydrodemolition  Concrete repair, including small and large repairs  Concrete surface repair using polymer concrete (including epoxy mortar)  Crack repair using epoxy injection  Chemical grout to seal leaks I-87\n\n[6] (USBR_Guide_to_Concrete_Repair_2015.pdf, page 168)\nGuide to Concrete Repair, Part I: Reclamation's Methodology for Concrete Maintenance & Repair they will develop higher bond strength when bonding to dry concrete. Finally, successfully injecting resins into fine cracks that are partially plugged with calcite can be very difficult. Figure 111. Cleaning the surface of a crack using a small grinder prior to gluing on the port and sealing the face of the crack with epoxy resin. Figure 112. Using compressed air to clean dust and debris from the crack opening. I-150\n\nQUESTION: How should a crack in concrete be inspected and repaired? (1 diagonal surface crack(s) found on the photo)\n\nINSTRUCTIONS:\n- Use only facts found in the sources above.\n- Write two parts with these headings: \"Inspection\" and \"Repair\".\n- Each part has at most 6 numbered steps in simple English. Do not repeat a step.\n- End EVERY step with the number of the source it came from in square brackets.\n  Example: \"1. Measure the crack width with a crack comparator card [2].\"\n- If the sources do not cover something, write \"not covered by the sources\".\n",
+  "rag_answer": "**Inspection**\n\n1. Conduct a visual inspection of the exposed concrete surface to identify and document the presence of cracks, disintegration, spalling, and other defects [1].\n2. Note the location, orientation, and pattern of the crack, including whether it is diagonal, horizontal, or vertical [2].\n3. Record the appearance of the crack—such as its width, if visible—and assess for signs of water or corrosion staining [2].\n4. Use a fold-out sketch to map the crack’s position relative to pipes, electrical galleries, and other openings [1].\n5. Take high-resolution photographs of the crack area with standardized lighting and clear visibility [2].\n6. Document the condition of the surrounding concrete, including any changes from previous inspections [2].\n\n**Repair**\n\n1. Cut the concrete surface adjacent to the crack to allow proper alignment and placement of the repair material [4].\n2. Apply the appropriate repair material according to the approved procedure and the nature of the crack [3].\n3. Ensure the repair material is applied with sufficient pressure for vertical or overhead repairs to achieve intimate contact with the substrate [3].\n4. For horizontal repairs or those involving formwork, use placement methods to guarantee good adhesion [3].\n5. After applying the repair material, remove forms once the repair has achieved sufficient strength [3].\n6. Clean the crack surface thoroughly using tools like a small grinder and compressed air to remove debris [6].\n\nA qualified inspector or engineer must confirm the method and acceptance criteria.",
+  "qwen_peak_gb": 1.73,
+  "severity": "Medium",
+  "depth_limitation": "Depth Pro estimates the distance from the camera to the visible surface (in metres). It does NOT measure the physical depth of the crack into the concrete. Measuring real crack depth needs calibration or a suitable method such as ultrasonic testing."
+}

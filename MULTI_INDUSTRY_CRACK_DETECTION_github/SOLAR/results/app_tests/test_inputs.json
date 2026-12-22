@@ -1,0 +1,17 @@
+{
+  "physical_damage.jpg": "IMG_0414_jpg.rf.f0709ddc339f6dd7e426c653c87789cf.jpg",
+  "defective.png": "Physical_Damge_476_jpg.rf.7a79d379683347ef8be1d3bbf49c9f36.jpg",
+  "dusty.png": "IMG_8576_jpg.rf.ca1aba7738426532822c7859efb9317b.jpg",
+  "bird_drop.png": "Bird_drop_81_jpg.rf.a32742f5ac89468065914a73a43a26a4.jpg",
+  "snow.png": "Snow-106-_jpg.rf.64a6f7c3975f0098042eafe5c9636623.jpg",
+  "no_defect_panel.png": "good-d9e936a6-fe6f-11ed-86e2-5c60ba7633ae_jpg.rf.217bb71ad4bef9c2215d275a7b6e60dd.jpg",
+  "_healthy_candidates": 59,
+  "test_video_18s.mp4": [
+    "IMG_0414_jpg.rf.f0709ddc339f6dd7e426c653c87789cf.jpg",
+    "Physical_Damge_476_jpg.rf.7a79d379683347ef8be1d3bbf49c9f36.jpg",
+    "IMG_8576_jpg.rf.ca1aba7738426532822c7859efb9317b.jpg",
+    "Bird_drop_81_jpg.rf.a32742f5ac89468065914a73a43a26a4.jpg",
+    "Snow-106-_jpg.rf.64a6f7c3975f0098042eafe5c9636623.jpg",
+    "good-d9e936a6-fe6f-11ed-86e2-5c60ba7633ae_jpg.rf.217bb71ad4bef9c2215d275a7b6e60dd.jpg"
+  ]
+}

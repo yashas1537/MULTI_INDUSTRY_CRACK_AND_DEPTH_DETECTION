@@ -1,0 +1,722 @@
+[
+ {
+  "chunk": 151,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 77,
+  "question": "How can a stable DC arc be achieved in a PV system?"
+ },
+ {
+  "chunk": 434,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 85,
+  "question": "What machine learning model achieved the highest classification accuracy across all degradation types?"
+ },
+ {
+  "chunk": 687,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 95,
+  "question": "How accurately can snow depth be measured on photovoltaic modules, and why is it challenging?"
+ },
+ {
+  "chunk": 698,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 99,
+  "question": "Why might tilt angle not be the best factor for designing PV systems in northern climates?"
+ },
+ {
+  "chunk": 847,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "How does a grid-connected inverter ensure maximum power extraction from a solar array?"
+ },
+ {
+  "chunk": 131,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 68,
+  "question": "How common are cell cracks in photovoltaic modules, and what factors contribute to their formation?"
+ },
+ {
+  "chunk": 291,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 14,
+  "question": "What camera type is suitable for EL imaging of PV modules based on cost, resolution, and sensitivity?"
+ },
+ {
+  "chunk": 800,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "Why are solar power prices so low in some countries despite high production costs?"
+ },
+ {
+  "chunk": 821,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "What are the main types of photovoltaic systems based on their application and configuration?"
+ },
+ {
+  "chunk": 753,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 122,
+  "question": "How does dust accumulation affect the performance of photovoltaic systems?"
+ },
+ {
+  "chunk": 572,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 47,
+  "question": "How does the soiling loss model account for weather conditions and module characteristics?"
+ },
+ {
+  "chunk": 770,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 127,
+  "question": "How does snow affect the efficiency of bifacial photovoltaic modules?"
+ },
+ {
+  "chunk": 744,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 119,
+  "question": "How does soiling affect the efficiency of photovoltaic systems in arid environments?"
+ },
+ {
+  "chunk": 935,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "Why are PERC cells being phased out in favor of TOPCon?"
+ },
+ {
+  "chunk": 671,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 89,
+  "question": "How does snow shading affect the energy output of photovoltaic systems?"
+ },
+ {
+  "chunk": 956,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "How do microinverters ensure each solar panel contributes its maximum power?"
+ },
+ {
+  "chunk": 785,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "How are environmental impacts of solar panel manufacturing typically assessed?"
+ },
+ {
+  "chunk": 599,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 58,
+  "question": "When should PV modules be cleaned to minimize soiling costs?"
+ },
+ {
+  "chunk": 311,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 23,
+  "question": "How can hot spot locations and sizes be determined using IRT data?"
+ },
+ {
+  "chunk": 6,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 7,
+  "question": "What is the IEA PVPS program's goal?"
+ },
+ {
+  "chunk": 813,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "How does the orientation of a solar array affect its efficiency?"
+ },
+ {
+  "chunk": 103,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 55,
+  "question": "What techniques are used to assess polymer degradation in photovoltaic modules?"
+ },
+ {
+  "chunk": 141,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 72,
+  "question": "How does the presence of cracked cells affect PV module performance over time?"
+ },
+ {
+  "chunk": 382,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 57,
+  "question": "How does EL intensity distribution relate to power loss in PV modules?"
+ },
+ {
+  "chunk": 126,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 66,
+  "question": "What factors influence the degradation of encapsulant materials in photovoltaic modules under damp-heat conditions?"
+ },
+ {
+  "chunk": 608,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 61,
+  "question": "How does the cleaning frequency affect the generator's correction factor kG over time?"
+ },
+ {
+  "chunk": 17,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 11,
+  "question": "What causes the majority of PV module failures, and how do they affect power output?"
+ },
+ {
+  "chunk": 887,
+  "source": "Wikipedia_Soiling_solar_energy.txt",
+  "page": 1,
+  "question": "What are the main types of solar panel cleaning methods, and how do they differ in terms of cost and labor?"
+ },
+ {
+  "chunk": 962,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "What factors contribute to varying degradation rates in different types of solar panels?"
+ },
+ {
+  "chunk": 881,
+  "source": "Wikipedia_Soiling_solar_energy.txt",
+  "page": 1,
+  "question": "What is the soiling loss (SL) and how is it defined?"
+ },
+ {
+  "chunk": 425,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 81,
+  "question": "How can the orientation of EL images be determined using the described method?"
+ },
+ {
+  "chunk": 269,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 136,
+  "question": "What type of discolouration is observed on the busbars, cell interconnects, and string interconnects?"
+ },
+ {
+  "chunk": 543,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 37,
+  "question": "How does soiling affect the performance of photovoltaic systems, and how is it measured?"
+ },
+ {
+  "chunk": 326,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 28,
+  "question": "How does the camera's accuracy affect the detection of temperature differences in PV modules?"
+ },
+ {
+  "chunk": 477,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 8,
+  "question": "How does soiling affect the performance of photovoltaic power plants?"
+ },
+ {
+  "chunk": 487,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 12,
+  "question": "How can module design be optimized to reduce snow-related losses in cold climates?"
+ },
+ {
+  "chunk": 515,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 25,
+  "question": "How does dew formation on photovoltaic modules occur despite low relative humidity?"
+ },
+ {
+  "chunk": 699,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 99,
+  "question": "How does a snow-melting model account for heat and mass transfer in PV systems?"
+ },
+ {
+  "chunk": 838,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "How does soiling affect the efficiency of photovoltaic modules?"
+ },
+ {
+  "chunk": 98,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 53,
+  "question": "How does UV fluorescence help detect degradation in solar cells?"
+ },
+ {
+  "chunk": 927,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How do quantum dot solar cells differ from traditional dye-sensitized solar cells in terms of material and efficiency?"
+ },
+ {
+  "chunk": 461,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 96,
+  "question": "How can series resistance be measured in solar cells using electroluminescence?"
+ },
+ {
+  "chunk": 116,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 62,
+  "question": "Why might a glass backsheet fail in a solar module?"
+ },
+ {
+  "chunk": 754,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 122,
+  "question": "How does dust accumulation affect the light transmission through solar glass covers?"
+ },
+ {
+  "chunk": 731,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 114,
+  "question": "How are dust particles classified and analyzed in the microscopic approach?"
+ },
+ {
+  "chunk": 389,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 61,
+  "question": "Why is InGaAs preferred over silicon for EL imaging?"
+ },
+ {
+  "chunk": 953,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "How does a smart solar panel differ from traditional solar panels in terms of power electronics?"
+ },
+ {
+  "chunk": 620,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 67,
+  "question": "How does soil deposition affect the performance of solar panels?"
+ },
+ {
+  "chunk": 178,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 93,
+  "question": "Why are some PV modules showing burn marks on their sub-modules?"
+ },
+ {
+  "chunk": 845,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "Why are dual-axis trackers necessary for high-concentration photovoltaic systems?"
+ },
+ {
+  "chunk": 907,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "What factors influence the fill factor in solar cells?"
+ },
+ {
+  "chunk": 920,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How does the use of both front and rear sides in bifacial solar cells improve energy production compared to traditional single-sided cells?"
+ },
+ {
+  "chunk": 776,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "How did the price of photovoltaic modules change from 2004 to 2011?"
+ },
+ {
+  "chunk": 414,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 73,
+  "question": "Why does the EL imaging show darkening at module edges?"
+ },
+ {
+  "chunk": 32,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 19,
+  "question": "Why does glass breakage occur in PV modules?"
+ },
+ {
+  "chunk": 914,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "What materials are commonly used in multi-junction solar cells?"
+ },
+ {
+  "chunk": 505,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 21,
+  "question": "What factors influence the chemical composition and origin of aeolian dust affecting photovoltaic systems?"
+ },
+ {
+  "chunk": 498,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 18,
+  "question": "How does soiling affect the performance of photovoltaic systems compared to atmospheric aerosols?"
+ },
+ {
+  "chunk": 626,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 70,
+  "question": "How does flipping monofacial modules upside down during nighttime affect soiling losses?"
+ },
+ {
+  "chunk": 575,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 48,
+  "question": "How can soiling losses in PV systems be modeled using environmental variables?"
+ },
+ {
+  "chunk": 117,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 62,
+  "question": "Why does delamination and glass breakage occur in solar modules?"
+ },
+ {
+  "chunk": 546,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 38,
+  "question": "What are some common types of soiling sensors used to measure performance loss in photovoltaic systems?"
+ },
+ {
+  "chunk": 784,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "How are photovoltaic cells manufactured, and why are they efficient?"
+ },
+ {
+  "chunk": 751,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 121,
+  "question": "How can soiling loss on solar panels be accurately measured using module power data?"
+ },
+ {
+  "chunk": 682,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 93,
+  "question": "How do variations in snow depth and frequency across Nordic countries affect photovoltaic power plant performance?"
+ },
+ {
+  "chunk": 149,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 77,
+  "question": "What causes burn marks on silicon modules?"
+ },
+ {
+  "chunk": 579,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 49,
+  "question": "How can average soiling loss of a PV site be estimated using nearby data?"
+ },
+ {
+  "chunk": 691,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 97,
+  "question": "How accurately do different snow sensors measure snow depth?"
+ },
+ {
+  "chunk": 799,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "When does grid parity typically occur for solar power?"
+ },
+ {
+  "chunk": 948,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "Why did solar panel prices drop significantly after 2008?"
+ },
+ {
+  "chunk": 544,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 37,
+  "question": "How does the Dust IQ sensor measure dust accumulation and ensure accurate calibration?"
+ },
+ {
+  "chunk": 713,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 104,
+  "question": "How does module orientation affect snow shedding?"
+ },
+ {
+  "chunk": 335,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 32,
+  "question": "Why are stable environmental conditions important for outdoor IR imaging of PV modules?"
+ },
+ {
+  "chunk": 966,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "How does tilt angle affect solar panel efficiency?"
+ },
+ {
+  "chunk": 761,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 124,
+  "question": "How can anti-soiling coatings improve PV efficiency in real-world conditions?"
+ },
+ {
+  "chunk": 652,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 81,
+  "question": "How does the reflectance of cleaned glass change over time?"
+ },
+ {
+  "chunk": 939,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How did Vietnam’s PV production capacity grow from 2021 to 2022?"
+ },
+ {
+  "chunk": 705,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 101,
+  "question": "How can frame design be improved to withstand snow and moisture loads?"
+ },
+ {
+  "chunk": 922,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How does increasing the ground albedo affect bifacial solar panel efficiency?"
+ },
+ {
+  "chunk": 774,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "How does photovoltaic technology contribute to reducing carbon emissions compared to fossil fuels?"
+ },
+ {
+  "chunk": 292,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 14,
+  "question": "Why is EL imaging valuable for identifying failure modes in PV modules?"
+ },
+ {
+  "chunk": 166,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 86,
+  "question": "What causes potential-induced degradation in crystalline silicon PV modules?"
+ },
+ {
+  "chunk": 62,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 34,
+  "question": "How are Rs and Rsh values determined from the I-V curve?"
+ },
+ {
+  "chunk": 710,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 103,
+  "question": "How does bifacial photovoltaic performance compare to traditional mono-facial systems in terms of energy yield?"
+ },
+ {
+  "chunk": 871,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "How does an inverter prevent islanding during a grid outage?"
+ },
+ {
+  "chunk": 971,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "How does the recycling of PV modules differ from traditional glass recycling?"
+ },
+ {
+  "chunk": 822,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "What factors influence the choice of solar system design and technology?"
+ },
+ {
+  "chunk": 584,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 51,
+  "question": "How are snowfall measurements used to estimate snow loss on photovoltaic arrays?"
+ },
+ {
+  "chunk": 640,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 78,
+  "question": "Why do soiling losses differ between single-axis and dual-axis trackers?"
+ },
+ {
+  "chunk": 179,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 94,
+  "question": "Why do micro-arcs occur at glued connectors in thin-film PV modules?"
+ },
+ {
+  "chunk": 656,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 83,
+  "question": "How often should PV modules be cleaned depending on local conditions?"
+ },
+ {
+  "chunk": 299,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 17,
+  "question": "How long does it take to inspect a 4 MWp PV plant using an EL camera on a drone?"
+ },
+ {
+  "chunk": 155,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 79,
+  "question": "How does PID affect the power output of a solar module over time?"
+ },
+ {
+  "chunk": 826,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "What is the typical capacity range of utility-scale photovoltaic systems?"
+ },
+ {
+  "chunk": 619,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 67,
+  "question": "Why does soiling loss increase with higher tilt angles?"
+ },
+ {
+  "chunk": 875,
+  "source": "Wikipedia_Potential-induced_degradation.txt",
+  "page": 1,
+  "question": "Why does shunting-type PID occur in crystalline silicon solar modules?"
+ },
+ {
+  "chunk": 638,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 77,
+  "question": "How did soiling rates change over time for single and dual-axis trackers?"
+ },
+ {
+  "chunk": 741,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 118,
+  "question": "How does dust accumulation affect the efficiency of photovoltaic modules?"
+ },
+ {
+  "chunk": 943,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How are PV solar cells separated during recycling?"
+ },
+ {
+  "chunk": 757,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 123,
+  "question": "How does air pollution affect the efficiency of solar energy systems?"
+ },
+ {
+  "chunk": 549,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 39,
+  "question": "How frequently should irradiance sensors be cleaned to maintain accurate performance measurements?"
+ },
+ {
+  "chunk": 870,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "How does a grid-connected PV system respond when the grid goes down?"
+ },
+ {
+  "chunk": 411,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 71,
+  "question": "Why do some solar cells have cracks that affect power output?"
+ },
+ {
+  "chunk": 745,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 119,
+  "question": "How does artificial soiling affect the efficiency of photovoltaic modules?"
+ },
+ {
+  "chunk": 972,
+  "source": "Wikipedia_Solar_panel.txt",
+  "page": 1,
+  "question": "How has the efficiency of solar panels improved over time?"
+ },
+ {
+  "chunk": 686,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 94,
+  "question": "How can snow shedding efficiency be better quantified in PV systems?"
+ },
+ {
+  "chunk": 901,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "How have solar cell costs decreased over time, and what factors contributed to this decline?"
+ },
+ {
+  "chunk": 874,
+  "source": "Wikipedia_Potential-induced_degradation.txt",
+  "page": 1,
+  "question": "What causes the degradation in crystalline silicon solar cells under negative voltage?"
+ },
+ {
+  "chunk": 588,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 52,
+  "question": "Why do the Marion and Townsend/Powers models show different snow loss percentages despite using the same weather data?"
+ },
+ {
+  "chunk": 257,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 131,
+  "question": "What factors contribute to module degradation and failure in solar panels?"
+ },
+ {
+  "chunk": 391,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 63,
+  "question": "What camera type is recommended for EL imaging of PV modules due to spectral sensitivity?"
+ },
+ {
+  "chunk": 348,
+  "source": "IEA_PVPS_T13-10_2018_Review_IR_EL_Imaging_PV_Field.pdf",
+  "page": 38,
+  "question": "How can accurate thermal signature localization be achieved during infrared imaging of large-scale PV plants?"
+ },
+ {
+  "chunk": 14,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 10,
+  "question": "What causes light-induced degradation (LID) in photovoltaic modules?"
+ },
+ {
+  "chunk": 41,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 23,
+  "question": "What defines a power loss failure in PV modules according to IEC standards?"
+ },
+ {
+  "chunk": 188,
+  "source": "IEA_PVPS_T13-01_2014_Review_of_Failures_of_PV_Modules.pdf",
+  "page": 99,
+  "question": "Why does the front glass in CdTe modules tend to break easily?"
+ },
+ {
+  "chunk": 856,
+  "source": "Wikipedia_Photovoltaic_system.txt",
+  "page": 1,
+  "question": "How can hybridizing CHP with PV increase the amount of PV deployed in a residential setting?"
+ },
+ {
+  "chunk": 796,
+  "source": "Wikipedia_Photovoltaic_module.txt",
+  "page": 1,
+  "question": "Why did solar module prices drop sharply after 2008?"
+ },
+ {
+  "chunk": 622,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 68,
+  "question": "How does vertical mounting affect the energy yield of bifacial photovoltaic modules compared to monofacial ones?"
+ },
+ {
+  "chunk": 893,
+  "source": "Wikipedia_Solar_cell.txt",
+  "page": 1,
+  "question": "What are the main types of solar cells, and how have they evolved over time?"
+ },
+ {
+  "chunk": 669,
+  "source": "IEA_PVPS_T13-21_2022_Soiling_Losses_PV_Plants.pdf",
+  "page": 88,
+  "question": "Why are bypass diodes exposed in landscape orientation despite partial snow cover?"
+ }
+]

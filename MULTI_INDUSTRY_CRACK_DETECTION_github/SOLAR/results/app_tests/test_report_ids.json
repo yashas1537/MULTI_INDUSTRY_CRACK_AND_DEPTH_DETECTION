@@ -1,0 +1,20 @@
+{
+  "ids": {
+    "physical_damage.jpg": "SOL-20261214-225543-27E1",
+    "defective.png": "SOL-20261214-225717-8470",
+    "dusty.png": "SOL-20261214-225840-D331",
+    "bird_drop.png": "SOL-20261214-230004-7D4F",
+    "snow.png": "SOL-20261214-230124-6A67",
+    "no_defect_panel.png": "SOL-20261214-230252-1B91",
+    "test_video_18s.mp4": "SOL-20261214-230259-37DD"
+  },
+  "seconds": {
+    "physical_damage.jpg": 93,
+    "defective.png": 84,
+    "dusty.png": 83,
+    "bird_drop.png": 80,
+    "snow.png": 88,
+    "no_defect_panel.png": 8,
+    "test_video_18s.mp4": 153
+  }
+}

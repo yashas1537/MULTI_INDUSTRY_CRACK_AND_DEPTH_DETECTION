@@ -1,0 +1,76 @@
+{
+  "image": "000001.png",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "quantization": "4-bit NF4 (vision encoder fp16)",
+  "generation_seconds": 14.7,
+  "gpu_peak_gb": 1.73,
+  "yolo": {
+    "image": "DATASET\\Test\\images\\000001.png",
+    "width": 512,
+    "height": 512,
+    "confidence_threshold": 0.25,
+    "crack_count": 4,
+    "crack_pixels": 2077,
+    "crack_area_percent": 0.792,
+    "cracks": [
+      {
+        "confidence": 0.855,
+        "bbox_xyxy": [
+          0,
+          376,
+          172,
+          419
+        ],
+        "location": "bottom-left",
+        "orientation": "horizontal",
+        "area_px": 1306,
+        "approx_length_px": 174.0,
+        "approx_mean_width_px": 7.5
+      },
+      {
+        "confidence": 0.678,
+        "bbox_xyxy": [
+          194,
+          413,
+          243,
+          420
+        ],
+        "location": "bottom-centre",
+        "orientation": "horizontal",
+        "area_px": 212,
+        "approx_length_px": 48.2,
+        "approx_mean_width_px": 4.4
+      },
+      {
+        "confidence": 0.585,
+        "bbox_xyxy": [
+          267,
+          406,
+          345,
+          422
+        ],
+        "location": "bottom-centre",
+        "orientation": "horizontal",
+        "area_px": 421,
+        "approx_length_px": 78.1,
+        "approx_mean_width_px": 5.4
+      },
+      {
+        "confidence": 0.53,
+        "bbox_xyxy": [
+          172,
+          403,
+          197,
+          411
+        ],
+        "location": "bottom-centre",
+        "orientation": "horizontal",
+        "area_px": 138,
+        "approx_length_px": 23.1,
+        "approx_mean_width_px": 6.0
+      }
+    ]
+  },
+  "prompt": "You are an assistant helping with visual screening of a steel surface for cracks.\n\nImage 1 is the original photo. Image 2 is the same photo with the cracks found by the YOLO\nsegmentation model coloured red.\n\nYOLO MEASUREMENTS (trusted numbers, do not change them; sizes are in pixels, not millimetres):\n{\n  \"image_size_px\": \"512x512\",\n  \"number_of_detected_cracks\": 4,\n  \"total_crack_area_px\": 2077,\n  \"crack_area_percent_of_image\": 0.792,\n  \"per_crack\": [\n    {\n      \"id\": 1,\n      \"location\": \"bottom-left\",\n      \"orientation\": \"horizontal\",\n      \"approx_length_px\": 174.0,\n      \"approx_mean_width_px\": 7.5,\n      \"area_px\": 1306,\n      \"confidence\": 0.855\n    },\n    {\n      \"id\": 2,\n      \"location\": \"bottom-centre\",\n      \"orientation\": \"horizontal\",\n      \"approx_length_px\": 48.2,\n      \"approx_mean_width_px\": 4.4,\n      \"area_px\": 212,\n      \"confidence\": 0.678\n    },\n    {\n      \"id\": 3,\n      \"location\": \"bottom-centre\",\n      \"orientation\": \"horizontal\",\n      \"approx_length_px\": 78.1,\n      \"approx_mean_width_px\": 5.4,\n      \"area_px\": 421,\n      \"confidence\": 0.585\n    },\n    {\n      \"id\": 4,\n      \"location\": \"bottom-centre\",\n      \"orientation\": \"horizontal\",\n      \"approx_length_px\": 23.1,\n      \"approx_mean_width_px\": 6.0,\n      \"area_px\": 138,\n      \"confidence\": 0.53\n    }\n  ]\n}\n\nRULES:\n- Base your answer on what you can see in the images and on the YOLO numbers above.\n- Do not invent measurements in millimetres; real size is unknown without a scale.\n- Physical crack depth cannot be seen or measured from a photo. Do not mention or guess depth.\n- If something is unclear, say so.\n\nWrite a short inspection description with these headings:\n1. Location - where the cracks are in the image.\n2. Shape - straight, curved, branched, continuous or broken.\n3. Size - length and width in pixels, using the YOLO numbers.\n4. Orientation - horizontal, vertical or diagonal.\n5. Severity - give an indicative visual severity (Low / Medium / High) and the reason, based only on\n   number, length, width and pattern of the cracks. This is an AI screening opinion only, not an\n   engineering decision.\n6. Note - one sentence saying a qualified inspector should confirm with a suitable test.\n",
+  "answer": "1. Location: The cracks are located along the lower portion of the image, primarily in the bottom-left, bottom-center, and another minor crack near the bottom-right. The main cracks are horizontally oriented and appear to run across the surface of the steel.\n2. Shape: The cracks are mostly straight lines, with some minor variations in shape due to the segmentation model's estimation. They are not branched or curved in a significant way.\n3. Size: The cracks have approximate lengths of 174 px, 48 px, 78 px, and 23 px respectively. Their mean widths are approximately 7.5 px, 4.4 px, 5.4 px, and 6.0 px respectively. The total area of all detected cracks is 2077 px\u00b2.\n4. Orientation: All cracks are horizontal.\n5. Severity: The cracks are medium severity. There are multiple cracks, with the longest being around 174 px long and having a mean width of about 7.5 px. The presence of multiple cracks, their relatively large size, and their horizontal orientation suggest they are significant defects that could compromise structural integrity.\n6. Note: A qualified inspector should confirm the presence of these cracks with a non-destructive testing method such as ultrasonic testing or magnetic particle testing to verify their extent and potential impact on the steel's integrity."
+}

@@ -1,0 +1,77 @@
+{
+  "_help": "SOLAR fact-check rules applied to AI text. A sentence is changed when ALL regex patterns in 'all_of' match it (case-insensitive) and NONE in 'none_of' match. action: 'replace' swaps the sentence for 'text'; 'note' keeps the sentence and adds 'text' after it. 'sections' limits where a rule is used (description, causes, repair).",
+  "rules": [
+    {
+      "id": "PHOTO_NO_CRACK_DEPTH",
+      "why": "A photo, YOLO or Depth Pro cannot measure how deep a crack in the glass or a cell goes (Depth Pro = camera-to-surface distance).",
+      "all_of": ["crack|fracture|break|damage", "\\bdeep\\b|depth"],
+      "none_of": ["cannot|can not|can't|does not|do not|not possible|unable|camera|distance|depth pro|depth of field"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "The photo and Depth Pro cannot measure how deep a crack goes; cracks in cells are checked with electroluminescence (EL) imaging."
+    },
+    {
+      "id": "NO_POWER_NUMBER_WITHOUT_SOURCE",
+      "why": "An exact power / energy / efficiency loss cannot be known from a photo. A number is only allowed when it comes from a cited document.",
+      "all_of": ["power|output|energy|yield|efficien|loss|production|generation|kwh|watt", "\\d+(\\.\\d+)?\\s?(%|percent|per cent|kwh|\\bw\\b|watts?)"],
+      "none_of": ["\\[\\d+\\]"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "The exact power loss cannot be known from a photo; it needs monitoring data or an I-V curve measurement of the module."
+    },
+    {
+      "id": "NO_HOTSPOT_FROM_PHOTO",
+      "why": "Hot spots are temperature differences: they need a thermal (infrared) camera, a normal photo cannot show or confirm them.",
+      "all_of": ["hot ?spot|overheat|temperature"],
+      "none_of": ["thermal|infrared|\\bir\\b|may|might|could|possib|risk|can cause|cannot|can not|not visible"],
+      "sections": ["description"],
+      "action": "note",
+      "text": "(Fact-check: hot spots cannot be seen on a normal photo - they need a thermal (infrared) camera.)"
+    },
+    {
+      "id": "NO_MICROCRACK_FROM_PHOTO",
+      "why": "Cell micro-cracks are usually invisible on a normal photo; they are found with electroluminescence (EL) imaging.",
+      "all_of": ["micro-?crack|cell crack", "(confirm|show|visible|see|seen|detect|reveal)"],
+      "none_of": ["electrolumin|\\bel\\b|cannot|can not|not visible|may|might|possib"],
+      "sections": ["description", "causes"],
+      "action": "note",
+      "text": "(Fact-check: cell micro-cracks are usually not visible on a normal photo - they need electroluminescence (EL) imaging.)"
+    },
+    {
+      "id": "NO_MM_FROM_PHOTO",
+      "why": "Real sizes in mm/cm cannot be known from the photo without a scale or calibration.",
+      "all_of": ["\\b\\d+(\\.\\d+)?\\s?(mm|millimet|cm|centimet|inch|inches)\\b"],
+      "none_of": [],
+      "sections": ["description"],
+      "action": "note",
+      "text": "(Fact-check: sizes from the photo are only known in pixels; real sizes need a scale or calibration.)"
+    },
+    {
+      "id": "NO_FITNESS_VERDICT",
+      "why": "The AI must not decide that a panel or system is safe, working normally or needs no action.",
+      "all_of": ["safe to use|is safe|no (safety )?(concern|risk|problem)|working (normally|fine|properly)|not dangerous|no (repair|action|maintenance) (is )?(needed|required)|does not need|acceptable|can be ignored|fully functional"],
+      "none_of": ["must (be )?(decide|confirm|determine)|technician|inspector|engineer|electrician|verif|ensur|check|confirm|only (proceed|work|start)|before|until|after"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Whether the panel is safe and working properly must be decided by a qualified PV technician; a photo cannot show this."
+    },
+    {
+      "id": "CAUSE_STATED_AS_FACT",
+      "why": "The cause of a solar panel defect cannot be confirmed from a photo (hail, impact, manufacturing faults and ageing can look alike).",
+      "all_of": ["(is|was|are|were) caused by|the cause (is|was)|is due to|are due to|resulted from|definitely|certainly"],
+      "none_of": ["possibl|may|might|could|likely|probabl|needs expert confirmation|not confirmed"],
+      "sections": ["description", "causes"],
+      "action": "note",
+      "text": "(possible - needs expert confirmation)"
+    },
+    {
+      "id": "ELECTRICAL_SAFETY",
+      "why": "Damaged PV modules still produce voltage in daylight; handling or cleaning them needs a qualified person and safe isolation.",
+      "all_of": ["(remov|replac|handl|touch|clean|repair)\\w*", "(broken|damaged|cracked|shattered|burn)\\w*"],
+      "none_of": ["qualified|isolat|disconnect|de-?energi|switch(ed)? off|ppe|glove|electric|safety|not covered"],
+      "sections": ["repair"],
+      "action": "note",
+      "text": "(Fact-check: damaged modules can still produce dangerous voltage in daylight - only a qualified person should handle them, after isolating the system.)"
+    }
+  ]
+}

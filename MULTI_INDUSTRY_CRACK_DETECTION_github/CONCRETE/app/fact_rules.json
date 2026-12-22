@@ -1,0 +1,77 @@
+{
+  "_help": "CONCRETE fact-check rules applied to AI text. A sentence is changed when ALL regex patterns in 'all_of' match it (case-insensitive) and NONE in 'none_of' match. action: 'replace' swaps the sentence for 'text'; 'note' keeps the sentence and adds 'text' after it. 'sections' limits where a rule is used (description, causes, repair).",
+  "rules": [
+    {
+      "id": "PHOTO_NO_DEPTH",
+      "why": "A photo, YOLO or Depth Pro cannot measure how deep a crack goes into the concrete (Depth Pro = camera-to-surface distance).",
+      "all_of": ["photo|image|picture|visual|camera|depth pro|yolo|segmentation", "(measur|determin|estimat|show|confirm|verif|calculat)\\w*.{0,40}(crack depth|depth of the crack|how deep|penetration depth)"],
+      "none_of": ["cannot|can not|can't|does not|do not|not possible|unable"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "The photo and Depth Pro cannot measure how deep the crack goes into the concrete; this needs other methods such as ultrasonic pulse velocity, impact-echo or a drilled core."
+    },
+    {
+      "id": "NO_DEPTH_NUMBER",
+      "why": "Any crack depth in mm/cm stated from a photo is invented (the old concrete demo hard-coded 1.45 mm - never again).",
+      "all_of": ["\\bdeep\\b|depth", "\\b\\d+(\\.\\d+)?\\s?(mm|millimet|cm|centimet|inch|inches)\\b"],
+      "none_of": ["cover depth|concrete cover|cannot|can not|does not|not measured"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Crack depth is not known: a photo cannot measure it (needs ultrasonic pulse velocity, impact-echo or a core)."
+    },
+    {
+      "id": "NO_MM_FROM_PHOTO",
+      "why": "Real sizes in mm cannot be known from the photo without a scale or calibration.",
+      "all_of": ["\\b\\d+(\\.\\d+)?\\s?(mm|millimet|cm|centimet|inch|inches)\\b"],
+      "none_of": [],
+      "sections": ["description"],
+      "action": "note",
+      "text": "(Fact-check: sizes from the photo are only known in pixels; real millimetres need a scale, a crack comparator card or calibration.)"
+    },
+    {
+      "id": "NO_FITNESS_VERDICT",
+      "why": "The AI must not decide that a structure is safe, sound, stable or needs no repair.",
+      "all_of": ["safe to use|is safe|structurally sound|no structural (concern|risk|problem)|is stable|not dangerous|no repair (is )?(needed|required)|does not need (a )?repair|acceptable|fit for (service|purpose)|can be ignored"],
+      "none_of": ["must (be )?(decide|confirm|determine)|engineer|inspector|criteria"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Whether the structure is safe, stable or acceptable must be decided by a qualified structural engineer; a photo cannot show this."
+    },
+    {
+      "id": "CAUSE_STATED_AS_FACT",
+      "why": "The cause of a concrete crack cannot be confirmed from a photo (shrinkage, settlement, thermal movement, overload and corrosion can look alike).",
+      "all_of": ["(is|was|are|were) caused by|the cause (is|was)|is due to|are due to|resulted from|definitely|certainly"],
+      "none_of": ["possibl|may|might|could|likely|probabl|needs expert confirmation|not confirmed"],
+      "sections": ["description", "causes"],
+      "action": "note",
+      "text": "(possible - needs expert confirmation)"
+    },
+    {
+      "id": "NO_REBAR_FROM_PHOTO",
+      "why": "A photo cannot show the condition of reinforcement inside the concrete.",
+      "all_of": ["photo|image|visual|picture", "(confirm|show|reveal|prove|determin)\\w*.{0,40}(reinforcement|rebar|steel bars?|corrosion inside|internal)"],
+      "none_of": ["cannot|can not|can't|does not|do not|not possible|unable|exposed"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "A photo cannot show the condition of reinforcement inside the concrete; that needs e.g. a cover meter, half-cell potential survey or opening up the concrete."
+    },
+    {
+      "id": "EPOXY_ACTIVE_CRACK",
+      "why": "Epoxy injection restores bond across dormant cracks; for active (moving) cracks the cause must be addressed first or a flexible method used (USACE EM 1110-2-2002 / USBR Guide to Concrete Repair).",
+      "all_of": ["epoxy", "active|moving|growing|widening|live crack"],
+      "none_of": ["not (suitable|recommended|for)|unless|first|cause|flexible|dormant"],
+      "sections": ["repair"],
+      "action": "note",
+      "text": "(Fact-check: epoxy injection is meant for dormant cracks; for active/moving cracks the cause must be found first or a flexible sealant used.)"
+    },
+    {
+      "id": "WIDTH_LIMIT_FROM_PHOTO",
+      "why": "Comparing a crack with allowable width limits needs a calibrated width measurement.",
+      "all_of": ["(within|below|under|exceed\\w*|above) (the )?(allowable|acceptable|permissible|code|tolerable) (crack )?(width|limit)"],
+      "none_of": ["measur|calibrat|engineer"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Whether the crack width is within allowable limits needs a calibrated width measurement (crack comparator card or microscope) checked by an engineer."
+    }
+  ]
+}

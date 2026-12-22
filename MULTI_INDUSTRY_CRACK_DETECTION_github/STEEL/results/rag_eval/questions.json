@@ -1,0 +1,722 @@
+[
+ {
+  "chunk": 315,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 153,
+  "question": "What causes aeroelastic instability in steel bridges?"
+ },
+ {
+  "chunk": 853,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 134,
+  "question": "What methods are being used to repair fatigue cracks in steel bridges?"
+ },
+ {
+  "chunk": 1321,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 64,
+  "question": "Why is cathodic protection effective for preventing pitting corrosion in steel?"
+ },
+ {
+  "chunk": 1342,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 68,
+  "question": "Why did the Silver Bridge fail catastrophically despite being designed for high stress?"
+ },
+ {
+  "chunk": 273,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 132,
+  "question": "What percentage of traffic on a road is expected to be trucks, according to the table provided?"
+ },
+ {
+  "chunk": 587,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 292,
+  "question": "What is the definition of \"Maximum Stress Range\" in the context of fatigue design?"
+ },
+ {
+  "chunk": 1442,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "What caused the collapse of the drilling rig's D-leg?"
+ },
+ {
+  "chunk": 1122,
+  "source": "NASA_SP-8082_Stress_Corrosion_Cracking_Metals.pdf",
+  "page": 39,
+  "question": "What are some key sources and publications referenced in the text related to stress-corrosion cracking?"
+ },
+ {
+  "chunk": 1475,
+  "source": "Wikipedia_Stress_corrosion_cracking.txt",
+  "page": 1,
+  "question": "Why did the periscope fail and cause the submarine to go out of service?"
+ },
+ {
+  "chunk": 1424,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "How does Miner's rule estimate fatigue life when multiple stress levels are applied?"
+ },
+ {
+  "chunk": 1294,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 54,
+  "question": "Why is hydrogen in titanium alloys a concern for SLC?"
+ },
+ {
+  "chunk": 1178,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 26,
+  "question": "Why does the stress corrosion cracking behavior vary with the orientation of the metal grain?"
+ },
+ {
+  "chunk": 626,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 2,
+  "question": "What is the purpose of the manual on bridge fatigue?"
+ },
+ {
+  "chunk": 7,
+  "source": "BIS_NDT_Metals_Brochure.pdf",
+  "page": 3,
+  "question": "How do experienced NDT personnel ensure accurate testing and minimize risks?"
+ },
+ {
+  "chunk": 216,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 102,
+  "question": "What is the live load distribution per exterior girder based on the lever rule?"
+ },
+ {
+  "chunk": 293,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 141,
+  "question": "How is the horizontal shear flow between the concrete deck and steel beam calculated?"
+ },
+ {
+  "chunk": 755,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 67,
+  "question": "Why are bolted connections problematic in concrete decks?"
+ },
+ {
+  "chunk": 261,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 127,
+  "question": "Why must details with net tensile stress be evaluated for fatigue?"
+ },
+ {
+  "chunk": 1198,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 31,
+  "question": "Why does phosphorized copper show higher susceptibility to season cracking compared to phosphorus-free copper?"
+ },
+ {
+  "chunk": 30,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 11,
+  "question": "What is the primary purpose of the Design and Evaluation of Steel Bridges manual?"
+ },
+ {
+  "chunk": 1293,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 54,
+  "question": "Why is cadmium plating on titanium prohibited?"
+ },
+ {
+  "chunk": 842,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 128,
+  "question": "What factors contributed to the failure of the Point Pleasant Bridge?"
+ },
+ {
+  "chunk": 552,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 273,
+  "question": "What design considerations should be included for stay cables to minimize fatigue and fracture risks?"
+ },
+ {
+  "chunk": 1055,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 63,
+  "question": "What are the key standards for non-destructive testing of metals and other materials?"
+ },
+ {
+  "chunk": 657,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 17,
+  "question": "Why are fatigue cracks in tension-dominated areas prioritized during inspection?"
+ },
+ {
+  "chunk": 927,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 12,
+  "question": "What NDT methods can detect corrosion without removing insulation?"
+ },
+ {
+  "chunk": 950,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 22,
+  "question": "How does radiography detect internal defects in a specimen?"
+ },
+ {
+  "chunk": 1003,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 43,
+  "question": "How does ultrasonic testing determine compressive strength and detect defects in concrete?"
+ },
+ {
+  "chunk": 1346,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 69,
+  "question": "Why are most SCC failures in high-strength steel due to hydrogen?"
+ },
+ {
+  "chunk": 201,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 93,
+  "question": "Why is stress range the dominant factor affecting fatigue resistance in bridge steel?"
+ },
+ {
+  "chunk": 911,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 4,
+  "question": "What is the purpose of the training course on NDT applications?"
+ },
+ {
+  "chunk": 237,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 114,
+  "question": "What is the reliability index β used for in steel bridge fatigue design?"
+ },
+ {
+  "chunk": 1444,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "What causes in-flight engine failures in aircraft?"
+ },
+ {
+  "chunk": 1402,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 85,
+  "question": "What factors influence the susceptibility of aluminum alloys to stress corrosion cracking?"
+ },
+ {
+  "chunk": 771,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 78,
+  "question": "Why is the softening technique recommended for bridges with cracking issues?"
+ },
+ {
+  "chunk": 757,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 68,
+  "question": "Why was a small stainless steel bolt used in the retrofit?"
+ },
+ {
+  "chunk": 1217,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 35,
+  "question": "Why do some copper alloys crack in industrial atmospheres but not in marine environments?"
+ },
+ {
+  "chunk": 373,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 183,
+  "question": "Why did some bridge failures not lead to collapse despite fractures?"
+ },
+ {
+  "chunk": 1485,
+  "source": "Wikipedia_Welding_defect.txt",
+  "page": 1,
+  "question": "Why do transverse cracks form perpendicular to the weld direction?"
+ },
+ {
+  "chunk": 826,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 117,
+  "question": "Why were only two smaller stiffeners specified instead of a full diaphragm in the pier cap?"
+ },
+ {
+  "chunk": 63,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 24,
+  "question": "What causes fatigue cracks in bridges?"
+ },
+ {
+  "chunk": 981,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 33,
+  "question": "What NDT methods are used to inspect welds on pipes?"
+ },
+ {
+  "chunk": 969,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 29,
+  "question": "How does the use of CMOS detectors improve the compactness and durability of X-ray imaging systems?"
+ },
+ {
+  "chunk": 1225,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 37,
+  "question": "Why does stress corrosion cracking in copper alloys typically follow transgranular paths?"
+ },
+ {
+  "chunk": 1126,
+  "source": "NASA_SP-8082_Stress_Corrosion_Cracking_Metals.pdf",
+  "page": 43,
+  "question": "What are some key structural and environmental factors considered in spacecraft design?"
+ },
+ {
+  "chunk": 240,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 115,
+  "question": "What causes fatigue in steel bridges according to AASHTO LRFD?"
+ },
+ {
+  "chunk": 1058,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 64,
+  "question": "What non-destructive testing methods are used to inspect welded steel tubes?"
+ },
+ {
+  "chunk": 1438,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "Why did the de Havilland Comet crashes occur despite extensive testing?"
+ },
+ {
+  "chunk": 1312,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 60,
+  "question": "What is the typical Kjcc threshold for high-strength steels in saltwater environments?"
+ },
+ {
+  "chunk": 307,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 149,
+  "question": "How are ribs fabricated and attached to the deck plate in an orthotropic steel bridge?"
+ },
+ {
+  "chunk": 1138,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 10,
+  "question": "Why were drafts of generalizations reviewed by experts?"
+ },
+ {
+  "chunk": 1330,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 66,
+  "question": "Why did the Silver Bridge collapse due to stress corrosion cracking?"
+ },
+ {
+  "chunk": 1057,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 64,
+  "question": "What NDT methods are used to inspect seamless steel tubes for pressure applications?"
+ },
+ {
+  "chunk": 1372,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 76,
+  "question": "Why does caustic cracking occur in austenitic stainless steels exposed to sodium-containing solutions?"
+ },
+ {
+  "chunk": 675,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 25,
+  "question": "Why was the maximum loading exceedance level set at 0.01% despite measured stresses being higher?"
+ },
+ {
+  "chunk": 1121,
+  "source": "NASA_SP-8082_Stress_Corrosion_Cracking_Metals.pdf",
+  "page": 38,
+  "question": "What NDT methods are recommended for inspecting space-vehicle components?"
+ },
+ {
+  "chunk": 1458,
+  "source": "Wikipedia_Hydrogen_embrittlement.txt",
+  "page": 1,
+  "question": "How does hydrogen embrittlement affect the fracture toughness of materials?"
+ },
+ {
+  "chunk": 1267,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 48,
+  "question": "How does water concentration and chloride levels affect the rate of stress corrosion cracking?"
+ },
+ {
+  "chunk": 1345,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 69,
+  "question": "Why can't the cracking mode distinguish between stress corrosion cracking and hydrogen embrittlement?"
+ },
+ {
+  "chunk": 1357,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 72,
+  "question": "Why does SCC occur in AISI type 303 stainless steel but not in AISI type 430F?"
+ },
+ {
+  "chunk": 64,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 25,
+  "question": "What load combination is used to assess a bridge's ability to withstand infinite life?"
+ },
+ {
+  "chunk": 1481,
+  "source": "Wikipedia_Welding_defect.txt",
+  "page": 1,
+  "question": "What steel zone has the lowest risk of cold cracking?"
+ },
+ {
+  "chunk": 589,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 293,
+  "question": "What is the definition of residual stress in a steel bridge?"
+ },
+ {
+  "chunk": 346,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 170,
+  "question": "What is the fatigue limit state verification requirement for the weld on the bottom flange of the steel girder?"
+ },
+ {
+  "chunk": 129,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 58,
+  "question": "How does reducing the initial flaw size affect fatigue life?"
+ },
+ {
+  "chunk": 1369,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 76,
+  "question": "Why does chloride stress cracking occur in austenitic stainless steel at elevated temperatures but not at room temperature?"
+ },
+ {
+  "chunk": 1151,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 18,
+  "question": "Why does the rule about SCC apply only to alloys, and not pure metals?"
+ },
+ {
+  "chunk": 1245,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 41,
+  "question": "What classification of aluminum alloy susceptibility is considered low based on service experience and test results?"
+ },
+ {
+  "chunk": 377,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 184,
+  "question": "Why doesn't a bridge collapse when a member fractures?"
+ },
+ {
+  "chunk": 1275,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 50,
+  "question": "Why does aluminum alloy SCC often show intergranular fracture?"
+ },
+ {
+  "chunk": 599,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 299,
+  "question": "How are fatigue and fracture criteria applied in steel bridge design and inspection?"
+ },
+ {
+  "chunk": 326,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 161,
+  "question": "Why are bolted connections to the flange discouraged in bridge design?"
+ },
+ {
+  "chunk": 1216,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 35,
+  "question": "Why does brass commonly suffer from stress corrosion cracking?"
+ },
+ {
+  "chunk": 1244,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 41,
+  "question": "What is the standard saltwater immersion condition used for testing aluminum alloy corrosion resistance?"
+ },
+ {
+  "chunk": 1420,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "What causes fatigue failure in railway wheels?"
+ },
+ {
+  "chunk": 656,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 17,
+  "question": "Why are bridges with FCMs subject to more frequent inspections?"
+ },
+ {
+  "chunk": 1449,
+  "source": "Wikipedia_Hydrogen_embrittlement.txt",
+  "page": 1,
+  "question": "How does hydrogen cause embrittlement in steel, and what mechanisms are involved?"
+ },
+ {
+  "chunk": 1069,
+  "source": "NASA_SP-8082_Stress_Corrosion_Cracking_Metals.pdf",
+  "page": 3,
+  "question": "What are the main areas of technology covered in the development of design criteria for space vehicles?"
+ },
+ {
+  "chunk": 823,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 114,
+  "question": "Why were the strain gauges installed at specific locations on the bridge?"
+ },
+ {
+  "chunk": 1425,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "Why does the order of stress cycles affect fatigue life?"
+ },
+ {
+  "chunk": 1319,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 64,
+  "question": "What steel types have low resistance to stress corrosion cracking?"
+ },
+ {
+  "chunk": 1266,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 48,
+  "question": "Why are certain aluminum alloys classified as highly susceptible to SCC?"
+ },
+ {
+  "chunk": 1158,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 21,
+  "question": "Why does the document suggest using macroscopic specimens instead of studying microfeatures directly?"
+ },
+ {
+  "chunk": 535,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 266,
+  "question": "How does the fatigue life of reinforcing steel depend on concrete beam dimensions and material properties?"
+ },
+ {
+  "chunk": 779,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 84,
+  "question": "Why were temporary tack welds removed from the Lehigh Canal Bridge?"
+ },
+ {
+  "chunk": 703,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 40,
+  "question": "Why does the hole's cold expansion create compressive residual stress?"
+ },
+ {
+  "chunk": 22,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 5,
+  "question": "How does fatigue stress affect the design and inspection of steel bridges?"
+ },
+ {
+  "chunk": 84,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 34,
+  "question": "Why are residual stresses considered in structural design?"
+ },
+ {
+  "chunk": 393,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 191,
+  "question": "How does the restrained web in the structure lead to stress development and potential fracture?"
+ },
+ {
+  "chunk": 1219,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 35,
+  "question": "Why is stress relief necessary for castings before service?"
+ },
+ {
+  "chunk": 1368,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 75,
+  "question": "What factors affect the ductile-to-brittle transition in ferritic stainless steels?"
+ },
+ {
+  "chunk": 1291,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 54,
+  "question": "Why did the titanium pressure vessel crack?"
+ },
+ {
+  "chunk": 960,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 26,
+  "question": "How does ultrasonic testing detect internal defects?"
+ },
+ {
+  "chunk": 530,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 264,
+  "question": "Why are delayed inspections required for high-strength steel welds?"
+ },
+ {
+  "chunk": 678,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 26,
+  "question": "Why is the hot-spot stress defined as the nominal stress in flat uniform plates?"
+ },
+ {
+  "chunk": 1282,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 51,
+  "question": "Why does the susceptibility to SCC in titanium alloys vary significantly across different environments?"
+ },
+ {
+  "chunk": 1237,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 39,
+  "question": "Why are holes drilled in aluminum parts to allow drainage, despite discouraging machining?"
+ },
+ {
+  "chunk": 1341,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 68,
+  "question": "Why did the Silver Bridge collapse due to a stress corrosion crack?"
+ },
+ {
+  "chunk": 1310,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 60,
+  "question": "What is the magnetic property of AISI 301 EFH steel?"
+ },
+ {
+  "chunk": 1161,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 22,
+  "question": "What type of specimen is commonly used to study stress-dependent cracking in chemical processes?"
+ },
+ {
+  "chunk": 1445,
+  "source": "Wikipedia_Fatigue_material.txt",
+  "page": 1,
+  "question": "What causes fatigue failures in critical components like turbine mounts, fan hubs, and submersible hulls?"
+ },
+ {
+  "chunk": 85,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 35,
+  "question": "How do residual stresses in welded steel bridges affect fatigue crack propagation?"
+ },
+ {
+  "chunk": 762,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 72,
+  "question": "How can the web gap in a structural connection be softened during retrofitting?"
+ },
+ {
+  "chunk": 847,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 131,
+  "question": "How can fatigue life be predicted in welded structural components?"
+ },
+ {
+  "chunk": 1218,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 35,
+  "question": "Why is manganese propeller bronze susceptible to SCC?"
+ },
+ {
+  "chunk": 263,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 128,
+  "question": "How many stress cycles per year should be limited to prevent fatigue crack growth in steel bridges?"
+ },
+ {
+  "chunk": 1169,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 23,
+  "question": "Why does the crack growth rate become insensitive to K in Region II?"
+ },
+ {
+  "chunk": 1352,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 71,
+  "question": "Why does stainless steel have a protective oxide layer?"
+ },
+ {
+  "chunk": 676,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 25,
+  "question": "What is the basis for the S-N curves in the local stress approach?"
+ },
+ {
+  "chunk": 1207,
+  "source": "NIST_Monograph156_Stress_Corrosion_Cracking_Control.pdf",
+  "page": 33,
+  "question": "Why did the cold-formed steel shells crack despite being annealed?"
+ },
+ {
+  "chunk": 487,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 244,
+  "question": "What factors must be considered when planning heat straightening repairs for damaged steel bridges?"
+ },
+ {
+  "chunk": 169,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 78,
+  "question": "How does Miner's rule estimate fatigue damage from variable stress ranges?"
+ },
+ {
+  "chunk": 696,
+  "source": "FHWA_Repair_Retrofit_Fatigue_Cracks_Steel_Bridges.pdf",
+  "page": 36,
+  "question": "How does peening affect the fatigue resistance of welds?"
+ },
+ {
+  "chunk": 984,
+  "source": "IAEA_Non_Destructive_Testing.pdf",
+  "page": 34,
+  "question": "How does ultrasonic thickness testing affect plant downtime?"
+ },
+ {
+  "chunk": 257,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 124,
+  "question": "Why does longer and thicker structural members increase fatigue cracking risks?"
+ },
+ {
+  "chunk": 515,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 258,
+  "question": "Why do fatigue failures commonly occur at riveted truss connections?"
+ },
+ {
+  "chunk": 1097,
+  "source": "NASA_SP-8082_Stress_Corrosion_Cracking_Metals.pdf",
+  "page": 25,
+  "question": "How can residual tensile stresses be controlled to prevent stress-corrosion cracking in assembled components?"
+ },
+ {
+  "chunk": 386,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 187,
+  "question": "What CVN impact energy values are required for different steel grades and plate thicknesses?"
+ },
+ {
+  "chunk": 37,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 14,
+  "question": "Why are welded details preferred over riveted ones in modern bridge design?"
+ },
+ {
+  "chunk": 244,
+  "source": "FHWA_Fatigue_Fracture_Steel_Bridges_NHI-16-016.pdf",
+  "page": 117,
+  "question": "What is the purpose of the fatigue limit state in bridge design?"
+ }
+]

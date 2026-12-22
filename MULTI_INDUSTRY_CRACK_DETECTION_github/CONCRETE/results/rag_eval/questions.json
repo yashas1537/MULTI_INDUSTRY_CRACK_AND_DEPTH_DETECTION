@@ -1,0 +1,722 @@
+[
+ {
+  "chunk": 306,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 129,
+  "question": "How is the displacement capacity of a ductile flexural wall calculated?"
+ },
+ {
+  "chunk": 857,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 674,
+  "question": "Where are flexure cracks typically located on bridge structures?"
+ },
+ {
+  "chunk": 1324,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 103,
+  "question": "Why is concrete in older locks often deteriorated?"
+ },
+ {
+  "chunk": 1345,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 111,
+  "question": "What factors affect the durability of preplaced-aggregate concrete in lock walls?"
+ },
+ {
+  "chunk": 1682,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 76,
+  "question": "Why might freeze-thaw damage in concrete occur despite using an AEA?"
+ },
+ {
+  "chunk": 2288,
+  "source": "Wikipedia_Concrete_degradation.txt",
+  "page": 1,
+  "question": "Why does concrete deteriorate due to pyrite oxidation in the presence of marine deposits?"
+ },
+ {
+  "chunk": 268,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 112,
+  "question": "What is the minimum wall thickness requirement based on the research?"
+ },
+ {
+  "chunk": 568,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 246,
+  "question": "What factors influence the seismic performance of brick infilled steel frames?"
+ },
+ {
+  "chunk": 1553,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 183,
+  "question": "What is the purpose of using a rebound hammer in concrete inspection?"
+ },
+ {
+  "chunk": 1606,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 32,
+  "question": "What factors contribute to concrete damage in Reclamation structures?"
+ },
+ {
+  "chunk": 1448,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 145,
+  "question": "Why did the exposed concrete walls deteriorate significantly despite being on bedrock?"
+ },
+ {
+  "chunk": 1127,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 39,
+  "question": "What causes differential movement in concrete structures?"
+ },
+ {
+  "chunk": 2068,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 287,
+  "question": "Why must concrete surfaces be kept wet during curing?"
+ },
+ {
+  "chunk": 1488,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 157,
+  "question": "Why are vertical anchorage profiles installed at 1.4 m lengths with slots for threaded rods?"
+ },
+ {
+  "chunk": 1428,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 137,
+  "question": "Why is proper vertical alignment critical during excavation?"
+ },
+ {
+  "chunk": 2250,
+  "source": "Wikipedia_Alkali-silica_reaction.txt",
+  "page": 1,
+  "question": "Why is proper dispersion of silica fume important in concrete mixes?"
+ },
+ {
+  "chunk": 1921,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 204,
+  "question": "Why was the slope of chutes limited to 35 degrees?"
+ },
+ {
+  "chunk": 2051,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 276,
+  "question": "What finish should be used for unformed surfaces?"
+ },
+ {
+  "chunk": 2032,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 267,
+  "question": "When should the government require a contractor to hire an independent testing agency?"
+ },
+ {
+  "chunk": 1296,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 94,
+  "question": "How should stitching dogs be positioned to distribute tension evenly across a crack?"
+ },
+ {
+  "chunk": 1981,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 243,
+  "question": "What ASTM standards are used for testing concrete properties like air content, chemical admixtures, and strength estimation?"
+ },
+ {
+  "chunk": 2044,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 272,
+  "question": "What is the recommended surface finish method for cast-in-place colored concrete?"
+ },
+ {
+  "chunk": 1523,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 172,
+  "question": "What factors influence the durability of concrete repairs in structural applications?"
+ },
+ {
+  "chunk": 1177,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 53,
+  "question": "What factors influence the choice of concrete removal methods?"
+ },
+ {
+  "chunk": 611,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 260,
+  "question": "What is the purpose of the ATC reports on earthquake damage evaluation and building seismic resistance?"
+ },
+ {
+  "chunk": 8,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 5,
+  "question": "What factors influence the evaluation of earthquake damage in concrete and masonry buildings?"
+ },
+ {
+  "chunk": 1584,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 21,
+  "question": "Why is regular inspection of concrete structures important?"
+ },
+ {
+  "chunk": 219,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 99,
+  "question": "What behavior mode applies when a reinforced concrete wall has high ductility and significant displacement capacity?"
+ },
+ {
+  "chunk": 287,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 122,
+  "question": "What factors determine the adequacy of boundary ties and wall thickness in reinforced concrete structures?"
+ },
+ {
+  "chunk": 760,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 294,
+  "question": "What non-destructive testing methods can be used to detect concrete defects?"
+ },
+ {
+  "chunk": 2175,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 358,
+  "question": "What is the cost of coating work to be included in the bid?"
+ },
+ {
+  "chunk": 257,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 109,
+  "question": "What factors influence the shear strength of walls and wall piers?"
+ },
+ {
+  "chunk": 1196,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 69,
+  "question": "How much concrete needs to be removed during repair work, and how is the quantity accurately estimated?"
+ },
+ {
+  "chunk": 33,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 21,
+  "question": "What factors must be considered when selecting repairs for earthquake-damaged buildings?"
+ },
+ {
+  "chunk": 2169,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 352,
+  "question": "What are the acceptable limits for gel time, viscosity, and tensile properties of the epoxy material?"
+ },
+ {
+  "chunk": 1796,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 138,
+  "question": "How should polymer concrete be protected during curing?"
+ },
+ {
+  "chunk": 1295,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 93,
+  "question": "What is slabjacking used for?"
+ },
+ {
+  "chunk": 1777,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 129,
+  "question": "How should layers of dry pack mortar be compacted to achieve a proper repair?"
+ },
+ {
+  "chunk": 842,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 659,
+  "question": "Why are concrete girders not considered composite structures?"
+ },
+ {
+  "chunk": 536,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 235,
+  "question": "What is the definition of a \"global\" structural component?"
+ },
+ {
+  "chunk": 1070,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 25,
+  "question": "How accurate is the rebound hammer method in predicting concrete strength?"
+ },
+ {
+  "chunk": 645,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 16,
+  "question": "What are the common types of bridge components and elements discussed in the passage?"
+ },
+ {
+  "chunk": 937,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 755,
+  "question": "How are prestressed box beams constructed compared to conventional I-beams?"
+ },
+ {
+  "chunk": 965,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 794,
+  "question": "What factors contribute to concrete box girder deterioration in traffic-exposed areas?"
+ },
+ {
+  "chunk": 2133,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 324,
+  "question": "How should formwork be constructed for repairing holes in walls?"
+ },
+ {
+  "chunk": 1017,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 6,
+  "question": "Why is detailed attention to detail crucial in repair work?"
+ },
+ {
+  "chunk": 1965,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 232,
+  "question": "When should concrete repairs be performed?"
+ },
+ {
+  "chunk": 1348,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 112,
+  "question": "What is the recommended precast concrete design for lock wall rehabilitation?"
+ },
+ {
+  "chunk": 1653,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 61,
+  "question": "Why does concrete with excessive mix water typically require removal and replacement?"
+ },
+ {
+  "chunk": 208,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 95,
+  "question": "What performance restoration methods are used for earthquake-damaged buildings?"
+ },
+ {
+  "chunk": 1902,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 192,
+  "question": "What types of concrete repairs and overlays are being implemented at Reclamation facilities?"
+ },
+ {
+  "chunk": 918,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 733,
+  "question": "Why does a low deck condition affect the superstructure rating in prestressed double tees?"
+ },
+ {
+  "chunk": 239,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 104,
+  "question": "How does crack distribution affect a structure's seismic performance?"
+ },
+ {
+  "chunk": 1450,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 146,
+  "question": "What materials were used to seal and insulate the wall during the repair?"
+ },
+ {
+  "chunk": 1406,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 132,
+  "question": "Why did erosion occur in the stilling basin, and what measures were taken to address it?"
+ },
+ {
+  "chunk": 774,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 504,
+  "question": "How are precast deck panels secured to the supporting structure?"
+ },
+ {
+  "chunk": 762,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 295,
+  "question": "What areas require special inspection of protective coatings on bridges?"
+ },
+ {
+  "chunk": 1215,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 73,
+  "question": "What type of sealant is recommended for repairing cracks in concrete?"
+ },
+ {
+  "chunk": 358,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 153,
+  "question": "What damage classification applies to masonry with moderate severity and visible cracks?"
+ },
+ {
+  "chunk": 1675,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 73,
+  "question": "Why are relief cuts made in concrete dams?"
+ },
+ {
+  "chunk": 1843,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 160,
+  "question": "Why is SFC preferred over polymer concretes for erosion-prone concrete repairs?"
+ },
+ {
+  "chunk": 1883,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 181,
+  "question": "Why is it important to maintain pressure during polyurethane resin injection?"
+ },
+ {
+  "chunk": 1499,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 162,
+  "question": "Why was reinforced concrete used instead of conventional concrete for the Kerrville Ponding Dam?"
+ },
+ {
+  "chunk": 818,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 631,
+  "question": "What non-destructive testing methods are used to assess cast-in-place slabs for structural integrity?"
+ },
+ {
+  "chunk": 70,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 37,
+  "question": "How are ground motion parameters estimated when strong-motion data is unavailable?"
+ },
+ {
+  "chunk": 2261,
+  "source": "Wikipedia_Alkali-silica_reaction.txt",
+  "page": 1,
+  "question": "Why are concrete ties in the German autobahns prone to accelerated structural degradation?"
+ },
+ {
+  "chunk": 1864,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 170,
+  "question": "Why might sealing be necessary for injection ports in cracked structures?"
+ },
+ {
+  "chunk": 1000,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 824,
+  "question": "What is the standard size of concrete pipe as defined in ASTM C 850?"
+ },
+ {
+  "chunk": 984,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 813,
+  "question": "What type of reinforcement is used in the walls and slabs of concrete box culverts?"
+ },
+ {
+  "chunk": 1225,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 76,
+  "question": "What methods can be used to stop cracks from spreading in massive concrete structures?"
+ },
+ {
+  "chunk": 1130,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 40,
+  "question": "How can plastic shrinkage cracking be prevented during concrete placement?"
+ },
+ {
+  "chunk": 241,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 105,
+  "question": "What is the minimum expected strength of yielding reinforcement based on nominal yield strength?"
+ },
+ {
+  "chunk": 1074,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 27,
+  "question": "How does ultrasonic pulse-velocity testing assess concrete quality?"
+ },
+ {
+  "chunk": 1521,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 171,
+  "question": "What methods are commonly used to assess concrete deterioration in dams?"
+ },
+ {
+  "chunk": 1443,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 141,
+  "question": "Why was a precast concrete U-flume chosen over sheet-pile walls?"
+ },
+ {
+  "chunk": 1315,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 99,
+  "question": "What factors should be considered when selecting a coating for concrete?"
+ },
+ {
+  "chunk": 2303,
+  "source": "Wikipedia_Concrete_degradation.txt",
+  "page": 1,
+  "question": "What causes concrete to expand after heating and cooling?"
+ },
+ {
+  "chunk": 301,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 128,
+  "question": "Why is the seismic performance of partially-grouted masonry less effective than fully-grouted masonry?"
+ },
+ {
+  "chunk": 1138,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 41,
+  "question": "What causes are commonly associated with concrete deterioration?"
+ },
+ {
+  "chunk": 1333,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 106,
+  "question": "Why might shotcrete be suitable for repairing old lock walls?"
+ },
+ {
+  "chunk": 2126,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 321,
+  "question": "What are the specific requirements for grinding concrete surfaces before repair?"
+ },
+ {
+  "chunk": 1977,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 241,
+  "question": "Why are RSMC requirements only needed for certain concrete placements?"
+ },
+ {
+  "chunk": 2302,
+  "source": "Wikipedia_Concrete_degradation.txt",
+  "page": 1,
+  "question": "What causes concrete to spall during fire exposure?"
+ },
+ {
+  "chunk": 1552,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 182,
+  "question": "What is the primary use of polyurethane in coating formulations?"
+ },
+ {
+  "chunk": 2319,
+  "source": "Wikipedia_Spall.txt",
+  "page": 1,
+  "question": "Why are tantalum or tungsten targets preferred over depleted uranium in spallation neutron sources?"
+ },
+ {
+  "chunk": 1073,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 26,
+  "question": "How accurate is the probe test in measuring in situ concrete strength?"
+ },
+ {
+  "chunk": 1376,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 120,
+  "question": "What caused the drop in flow rate after the repair at Pine Flat Dam?"
+ },
+ {
+  "chunk": 672,
+  "source": "FHWA_Bridge_Inspectors_Reference_Manual_Vol1.pdf",
+  "page": 56,
+  "question": "Why are stress reversals in wire rope members a concern during normal operations?"
+ },
+ {
+  "chunk": 2254,
+  "source": "Wikipedia_Alkali-silica_reaction.txt",
+  "page": 1,
+  "question": "Why are heavy aggregates tested for alkali-silica reaction before nuclear use?"
+ },
+ {
+  "chunk": 1126,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 39,
+  "question": "How can concrete damage from freezing and thawing be prevented?"
+ },
+ {
+  "chunk": 1469,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 153,
+  "question": "Why are epoxy resins not prepackaged in \"sausage\" cartridges?"
+ },
+ {
+  "chunk": 1269,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 87,
+  "question": "Why is epoxy injection less effective when cracks contain water?"
+ },
+ {
+  "chunk": 1347,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 112,
+  "question": "Why are precast concrete panels preferred over cast-in-place for lock wall rehabilitation?"
+ },
+ {
+  "chunk": 1360,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 116,
+  "question": "Why were precast concrete panels chosen over shotcrete for repairing the river wall at Troy Lock?"
+ },
+ {
+  "chunk": 72,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 38,
+  "question": "What documents should be reviewed before field investigation?"
+ },
+ {
+  "chunk": 1495,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 161,
+  "question": "How are geomembranes and geocomposites typically installed on dams?"
+ },
+ {
+  "chunk": 571,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 247,
+  "question": "What research studies have been conducted on masonry structures and their reinforcement?"
+ },
+ {
+  "chunk": 2025,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 264,
+  "question": "What temperature range should be used for concrete placement when the job includes RSMC?"
+ },
+ {
+  "chunk": 329,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 137,
+  "question": "Why does distributed reinforcement enhance shear transfer in masonry walls?"
+ },
+ {
+  "chunk": 2181,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 361,
+  "question": "What qualifications are required for coating applicators?"
+ },
+ {
+  "chunk": 139,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 68,
+  "question": "How does the penetrating radar technique determine wall conditions like thickness and reinforcing steel location?"
+ },
+ {
+  "chunk": 1845,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 161,
+  "question": "How thick should SFC be applied for thin repairs?"
+ },
+ {
+  "chunk": 1372,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 119,
+  "question": "Why did the grout repairs fail at Little Goose Lock?"
+ },
+ {
+  "chunk": 1755,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 118,
+  "question": "What surface preparation steps are essential before applying a concrete coating?"
+ },
+ {
+  "chunk": 1886,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 182,
+  "question": "Why does resin often fail to cure properly in cracks?"
+ },
+ {
+  "chunk": 1609,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 33,
+  "question": "Why is it important to obtain concrete cores for assessing damage?"
+ },
+ {
+  "chunk": 1149,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 45,
+  "question": "Why does polymer repair material often cause cracking in concrete?"
+ },
+ {
+  "chunk": 1247,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 82,
+  "question": "What causes cracks in concrete piles to seal without requiring repair?"
+ },
+ {
+  "chunk": 361,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 155,
+  "question": "How is reinforced masonry beam damage classified when cracks are visible but no plastic hinge develops?"
+ },
+ {
+  "chunk": 1275,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 88,
+  "question": "What adhesive was found most effective for repairing cracked concrete in the field?"
+ },
+ {
+  "chunk": 582,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 250,
+  "question": "What are some key findings from the research on lateral force transfer in buildings?"
+ },
+ {
+  "chunk": 2266,
+  "source": "Wikipedia_Concrete_cover.txt",
+  "page": 1,
+  "question": "Why is a sufficient concrete cover necessary for steel reinforcement?"
+ },
+ {
+  "chunk": 313,
+  "source": "FEMA_306_Evaluation_of_Earthquake_Damaged_Concrete_and_Masonry_Wall_Buildings.pdf",
+  "page": 132,
+  "question": "What factors limit the ductility capacity of reinforced masonry components?"
+ },
+ {
+  "chunk": 1621,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 40,
+  "question": "Why were the voids under the spillway floor slab not immediately repaired?"
+ },
+ {
+  "chunk": 1835,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 156,
+  "question": "What is the curing requirement for preplaced aggregate concrete?"
+ },
+ {
+  "chunk": 1214,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 73,
+  "question": "How should cracks in concrete be repaired using conventional reinforcement?"
+ },
+ {
+  "chunk": 1763,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 122,
+  "question": "Why is surface grinding limited on hydraulic concrete surfaces?"
+ },
+ {
+  "chunk": 1246,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 81,
+  "question": "What repair method involves taking no action when concrete damage is detected but poses no operational issues?"
+ },
+ {
+  "chunk": 1877,
+  "source": "USBR_Guide_to_Concrete_Repair_2015.pdf",
+  "page": 178,
+  "question": "How are injection ports installed in concrete cracks?"
+ },
+ {
+  "chunk": 1423,
+  "source": "USACE_EM_1110-2-2002_Evaluation_and_Repair_of_Concrete_Structures.pdf",
+  "page": 136,
+  "question": "Why was debris removal reduced after the implementation of the new sluice operation policy?"
+ }
+]

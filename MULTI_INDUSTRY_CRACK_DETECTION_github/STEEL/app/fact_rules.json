@@ -1,0 +1,59 @@
+{
+  "_help": "Fact-check rules applied to AI text. A sentence is changed when ALL regex patterns in 'all_of' match it (case-insensitive) and NONE in 'none_of' match. action: 'replace' swaps the sentence for 'text'; 'note' keeps the sentence and adds 'text' after it. 'sections' limits where a rule is used (description, causes, repair).",
+  "rules": [
+    {
+      "id": "PT_MT_NO_DEPTH",
+      "why": "Dye/liquid penetrant (PT) and magnetic particle (MT/MPI) testing only show surface or near-surface cracks. They do NOT measure crack depth.",
+      "all_of": ["penetrant|\\bPT\\b|\\bDPI\\b|magnetic particle|\\bMPI\\b|\\bMT\\b", "depth|how deep|deep the crack|through-thickness"],
+      "none_of": ["do(es)? not (measure|show|give).{0,30}depth", "cannot (measure|show|determine).{0,30}depth"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Dye/liquid penetrant and magnetic particle testing show where a crack is on (or, for magnetic particle, just below) the surface, but they do not measure crack depth; depth needs ultrasonic testing (UT) or a similar method."
+    },
+    {
+      "id": "PHOTO_NO_DEPTH",
+      "why": "A photo, YOLO or Depth Pro cannot measure how deep a crack goes into the steel.",
+      "all_of": ["photo|image|picture|visual|camera|depth pro|yolo|segmentation", "(measur|determin|estimat|show|confirm|verif|calculat)\\w*.{0,40}(crack depth|depth of the crack|how deep|penetration depth)"],
+      "none_of": ["cannot|can not|can't|does not|do not|not possible|unable"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "The photo and Depth Pro cannot measure how deep the crack goes into the steel; this needs ultrasonic testing or another suitable NDT method."
+    },
+    {
+      "id": "MT_FERROMAGNETIC_ONLY",
+      "why": "Magnetic particle testing only works on ferromagnetic materials (e.g. carbon steel), not on austenitic stainless steel or aluminium.",
+      "all_of": ["magnetic particle|\\bMPI\\b|\\bMT\\b", "all metals|any metal|stainless|austenitic|alumin"],
+      "none_of": ["not (suitable|applicable|work)|only (for|on|works)|ferromagnetic"],
+      "sections": ["causes", "repair"],
+      "action": "note",
+      "text": "(Fact-check: magnetic particle testing works only on ferromagnetic steels, not on austenitic stainless steel or aluminium.)"
+    },
+    {
+      "id": "NO_MM_FROM_PHOTO",
+      "why": "Real sizes in mm cannot be known from the photo without a scale or calibration.",
+      "all_of": ["\\b\\d+(\\.\\d+)?\\s?(mm|millimet|cm|centimet|inch|inches)\\b"],
+      "none_of": [],
+      "sections": ["description"],
+      "action": "note",
+      "text": "(Fact-check: sizes from the photo are only known in pixels; real millimetres need a scale or calibration.)"
+    },
+    {
+      "id": "NO_FITNESS_VERDICT",
+      "why": "The AI must not decide that a part is safe, acceptable or needs no repair.",
+      "all_of": ["safe to use|is safe|no repair (is )?(needed|required)|does not need (a )?repair|acceptable|fit for (service|purpose)|passes inspection|can be ignored"],
+      "none_of": ["must (be )?(decide|confirm|determine)|engineer|inspector|criteria"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Whether the part is safe or acceptable must be decided by a qualified engineer using the applicable code and acceptance criteria."
+    },
+    {
+      "id": "VISUAL_NO_SUBSURFACE",
+      "why": "Visual inspection and photos only show the surface; they cannot confirm internal (subsurface) defects.",
+      "all_of": ["visual|photo|image", "(confirm|detect|reveal|show)\\w*.{0,30}(subsurface|internal|inside the (steel|metal))"],
+      "none_of": ["cannot|can not|can't|does not|do not|not possible|unable"],
+      "sections": ["description", "causes", "repair"],
+      "action": "replace",
+      "text": "Visual inspection and photos only show the surface; internal (subsurface) defects need ultrasonic or radiographic testing."
+    }
+  ]
+}

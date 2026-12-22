@@ -1,0 +1,25 @@
+# Python packages for STEEL CRACK AI (known-good versions, Python 3.14, 12 Dec 2026).
+# PyTorch is NOT in this list: setup_new_laptop.ps1 installs the GPU (CUDA) or the processor-only version first.
+# bitsandbytes (Qwen 4-bit) is installed by the setup script only on laptops with an NVIDIA GPU.
+ultralytics==8.4.233
+opencv-python==5.1.0.95
+numpy==2.5.4
+pillow==13.0.0
+pillow_heif==1.9.0
+timm==1.0.32
+transformers==5.27.0
+accelerate==1.16.0
+safetensors==0.8.0
+huggingface_hub==2.7.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+pypdf==7.3.1
+gradio==6.33.0
+gradio_client==2.7.2
+pandas==3.1.2
+matplotlib==3.11.2
+scipy==1.18.1
+psutil==7.2.2
+requests==2.34.2
+truststore==0.10.5
+imageio-ffmpeg==0.8.2
